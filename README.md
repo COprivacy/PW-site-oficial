@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://coprivacy.github.io/PW-site-oficial/"><strong>Acessar Site Oficial Online</strong></a> •
+  <a href="https://pwchat.com.br/"><strong>Acessar Site Oficial Online (pwchat.com.br)</strong></a> •
   <a href="https://github.com/COprivacy/PW-chat-jogo/releases/latest"><strong>Baixar Aplicativo (GitHub Releases)</strong></a> •
   <a href="#recursos-principais">Recursos</a> •
   <a href="#robo-mascote-oficial">Mascote</a> •
@@ -91,8 +91,8 @@ Para publicar este site no seu repositório oficial do GitHub:
    - Branch: **`main`**
    - Pasta: **`/ (root)`**
 5. Clique em **Save**.
-6. Em cerca de 1 a 2 minutos, seu site estará no ar no endereço:
-   **`https://coprivacy.github.io/PW-site-oficial/`**
+6. Em cerca de 1 a 2 minutos, seu site estará no ar no endereço oficial:
+   **`https://pwchat.com.br/`**
 
 ---
 
