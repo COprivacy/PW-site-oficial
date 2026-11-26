@@ -807,18 +807,11 @@ document.addEventListener('DOMContentLoaded', () => {
   syncLatestGitHubRelease();
 
   // ----------------------------------------------------
-  // 8. Botão Abrir no Navegador
+  // 8. Botão Abrir no Navegador (https://pw-oficial.web.app/)
   // ----------------------------------------------------
   document.querySelectorAll('.btn-open-web').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      const demoSec = document.getElementById('demo');
-      if (!demoSec) return;
-      e.preventDefault();
+    btn.addEventListener('click', () => {
       playSound('click');
-      demoSec.scrollIntoView({ behavior: 'smooth' });
-      setTimeout(() => {
-        if (chatInputField) chatInputField.focus();
-      }, 600);
     });
   });
 
