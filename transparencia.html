@@ -62,10 +62,10 @@
       <div class="section-pill">ARQUITETURA ABERTA</div>
       <h1 class="subpage-title">Transparência do PW</h1>
       <p class="subpage-subtitle">
-        Acreditamos que confiança se constrói mostrando exatamente como o programa funciona no seu computador. Veja todas as permissões, armazenamentos locais e protocolos de rede utilizados pelo PW.
+        Acreditamos que confiança se constrói mostrando exatamente como o aplicativo funciona no seu PC e no seu celular. Veja todas as permissões, armazenamentos locais privados e protocolos de rede utilizados pelo PW.
       </p>
       <div class="subpage-meta-bar">
-        <span>Plataforma: PW Desktop Windows (x64) &amp; Web</span>
+        <span>Plataformas: Windows Desktop (x64), Android &amp; Web</span>
         <span>•</span>
         <span>Desenvolvido por: Pavisoft Sistemas</span>
       </div>
@@ -78,17 +78,17 @@
         <div class="doc-sidebar-title">Resumo Técnico</div>
         <ul class="doc-nav-list">
           <li><a href="#mapa-dados">1. Onde Cada Dado Fica</a></li>
-          <li><a href="#permissoes">2. Permissões no Windows</a></li>
+          <li><a href="#permissoes">2. Permissões (PC &amp; Android)</a></li>
           <li><a href="#criptografia">3. Rede e Criptografia</a></li>
-          <li><a href="#integridade">4. Integridade do Executável</a></li>
+          <li><a href="#integridade">4. Integridade do Aplicativo</a></li>
         </ul>
       </aside>
 
       <div class="doc-main">
         <article class="doc-card" id="mapa-dados">
-          <h2>1. O Que Fica no Seu PC vs. O Que Vai para a Rede</h2>
+          <h2>1. O Que Fica no Seu Dispositivo vs. O Que Vai para a Rede</h2>
           <p>
-            Diferente de mensageiros que armazenam todo o histórico de conversa e arquivos eternamente em nuvem centralizada, o PW separa claramente dados locais, tráfego em tempo real e autenticação:
+            Diferente de mensageiros que armazenam todo o histórico de conversa e arquivos eternamente em nuvem centralizada ou espalham fotos na galeria do celular, o PW separa claramente dados locais privados, tráfego em tempo real e autenticação:
           </p>
 
           <div class="doc-table-wrap">
@@ -107,9 +107,24 @@
                   <td>Permitir login, avatar, status e busca de amigos por <code class="doc-code-inline">PW-XXXX</code>.</td>
                 </tr>
                 <tr>
+                  <td><strong>Sessões Conectadas</strong></td>
+                  <td>Controle autenticado no servidor (máximo de 3 dispositivos)</td>
+                  <td>Proteger a conta contra uso simultâneo indevido, bloqueando um 4º aparelho até o usuário encerrar outra sessão.</td>
+                </tr>
+                <tr>
                   <td><strong>Mensagens &amp; DMs</strong></td>
-                  <td>Efêmero via WebSockets + arquivo local <code class="doc-code-inline">pw-local-database.json</code></td>
-                  <td>Entrega instantânea sem armazenamento permanente do chat na nuvem.</td>
+                  <td>Efêmero via WebSockets + armazenamento local privado (Windows, Web ou sandbox interno do Android)</td>
+                  <td>Entrega instantânea sem arquivamento permanente de conversas privadas na nuvem.</td>
+                </tr>
+                <tr>
+                  <td><strong>Mídias (Fotos, Vídeos, Áudios e Docs)</strong></td>
+                  <td>Cofre privado local no dispositivo (no Android fica isolado no sandbox do app, fora de <code class="doc-code-inline">Android/media/</code>)</td>
+                  <td>Garantir privacidade total: outros apps não leem seus arquivos e a Galeria do celular não fica poluída.</td>
+                </tr>
+                <tr>
+                  <td><strong>Backup Portátil (<code class="doc-code-inline">.pwbackup</code>)</strong></td>
+                  <td>Gerado sob demanda pelo usuário (salvo em Downloads, com criptografia opcional AES-GCM 256-bit)</td>
+                  <td>Permitir levar conversas e mídias locais ao trocar de celular ou formatar o computador.</td>
                 </tr>
                 <tr>
                   <td><strong>Voz &amp; Tela (60 FPS)</strong></td>
@@ -123,7 +138,7 @@
                 </tr>
                 <tr>
                   <td><strong>Logs de Estabilidade</strong></td>
-                  <td>Somente local em <code class="doc-code-inline">%APPDATA%\PW\logs\pw.log</code></td>
+                  <td>Somente local em <code class="doc-code-inline">%APPDATA%\PW\logs\pw.log</code> (Windows)</td>
                   <td>Diagnóstico técnico sob demanda, com limite e rotação automática a cada 5 MB.</td>
                 </tr>
               </tbody>
@@ -132,13 +147,14 @@
         </article>
 
         <article class="doc-card" id="permissoes">
-          <h2>2. Permissões Solicitadas no Windows — Tudo Sob Demanda</h2>
+          <h2>2. Permissões no Windows e no Android — Tudo Sob Demanda</h2>
           <ul class="doc-list">
             <li><strong>Microfone e Câmera:</strong> Acessados exclusivamente quando você entra em uma sala de voz/vídeo ou realiza testes manuais em <em>Voz e Áudio</em>. Ao desconectar da call ou ativar o mudo, o fluxo de captura é encerrado.</li>
-            <li><strong>Captura de Tela e Áudio do Sistema:</strong> A API de captura do Electron (<code class="doc-code-inline">desktopCapturer</code>) lista suas janelas e monitores somente quando você abre a janela de seleção para iniciar uma transmissão.</li>
-            <li><strong>Atalho Global (Push-to-Talk):</strong> Um atalho global do sistema operacional (como <code class="doc-code-inline">Ctrl Esquerdo</code>) só é registrado se você selecionar o modo <em>Push-to-Talk</em> nas configurações de voz — nenhuma digitação comum é monitorada.</li>
-            <li><strong>Inicialização com Windows &amp; Bandeja:</strong> Totalmente configurável dentro do app; se desativado pelo usuário, o programa não inicia em segundo plano no boot do sistema.</li>
-            <li><strong>Detecção de Jogos (Game Activity):</strong> Pode ser ligada ou desligada a qualquer momento nas Configurações para exibir ou ocultar o jogo aberto no seu perfil.</li>
+            <li><strong>Armazenamento Privado no Android (Zero Permissão Invasiva):</strong> O PW <strong>não</strong> solicita acesso amplo a todos os arquivos do celular nem cria pastas públicas em <code class="doc-code-inline">Android/media/</code>. Quando você envia uma foto ou documento, o seletor nativo do Android concede acesso apenas ao item escolhido naquele momento.</li>
+            <li><strong>Notificações &amp; Chamadas em Segundo Plano (Android):</strong> Utilizadas apenas para entregar avisos de novas mensagens e manter a estabilidade da chamada de voz quando você minimiza o app durante o jogo.</li>
+            <li><strong>Captura de Tela e Áudio do Sistema:</strong> Tanto no Windows quanto no Android, a captura de tela só é iniciada após confirmação explícita do usuário na janela nativa do sistema.</li>
+            <li><strong>Atalho Global (Push-to-Talk no Windows):</strong> Só é registrado se você selecionar o modo <em>Push-to-Talk</em> nas configurações de voz — nenhuma digitação comum é monitorada.</li>
+            <li><strong>Inicialização com Windows, Bandeja &amp; Atividade de Jogo:</strong> Totalmente configuráveis dentro do app; se desativados pelo usuário, permanecem desligados.</li>
           </ul>
         </article>
 

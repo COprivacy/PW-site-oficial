@@ -62,12 +62,12 @@
       <div class="section-pill">SUPORTE &amp; GUIAS</div>
       <h1 class="subpage-title">Central de Ajuda do PW</h1>
       <p class="subpage-subtitle">
-        Tutoriais diretos sobre instalação no Windows, Gamer ID, criação de servidores, configuração de áudio, transmissão em 60 FPS e solução de problemas de conexão.
+        Tutoriais diretos sobre instalação, Gamer ID, servidores, áudio, transmissão em 60 FPS, cofre privado de mídias no Android, backup <code class="doc-code-inline">.pwbackup</code> e limite de sessões.
       </p>
 
       <div class="help-search-wrap">
         <svg class="help-search-icon pw-icon-sm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-        <input type="text" id="helpSearchInput" class="help-search-input" placeholder="Buscar dúvida (ex: microfone, Gamer ID, convite, 60 FPS, logs...)" aria-label="Buscar na Central de Ajuda">
+        <input type="text" id="helpSearchInput" class="help-search-input" placeholder="Buscar dúvida (ex: backup, Android, 3 sessões, microfone, Gamer ID, 60 FPS...)" aria-label="Buscar na Central de Ajuda">
       </div>
     </div>
   </section>
@@ -84,6 +84,8 @@
           <li><a href="#transmissao">Transmissão de Tela 60 FPS</a></li>
           <li><a href="#redes">Diagnóstico de Chamada &amp; Redes</a></li>
           <li><a href="#logs">Logs Técnicos &amp; Suporte</a></li>
+          <li><a href="#armazenamento-backup">Armazenamento no Android &amp; Backup</a></li>
+          <li><a href="#limite-sessoes">Limite de 3 Sessões Simultâneas</a></li>
         </ul>
       </aside>
 
@@ -181,6 +183,29 @@
           <p style="margin-top: 0.9rem;">
             Quer saber mais sobre quais dados ficam locais e quais trafegam na rede? Leia nossa página de <a href="transparencia.html" style="color: var(--pw-purple-light); text-decoration: underline;">Transparência</a> e nossa <a href="privacidade.html" style="color: var(--pw-purple-light); text-decoration: underline;">Política de Privacidade</a>.
           </p>
+        </article>
+
+        <article class="doc-card help-topic-card" id="armazenamento-backup">
+          <h2>8. Onde Ficam Suas Mídias no Android &amp; Como Fazer Backup (<code class="doc-code-inline">.pwbackup</code>)</h2>
+          <p>
+            Se você procurar uma pasta do PW em <code class="doc-code-inline">Android/media/</code> no gerenciador de arquivos do celular, não vai encontrá-la — e isso é <strong>intencional para proteger sua privacidade</strong>:
+          </p>
+          <ul class="doc-list">
+            <li><strong>Cofre Interno Privado (Sandbox):</strong> Todas as fotos, vídeos, áudios, documentos e o histórico das suas conversas no Android ficam isolados na área interna privada do aplicativo. Nenhum outro app consegue ler esses arquivos, e a Galeria do seu celular não fica cheia de imagens recebidas nos chats.</li>
+            <li><strong>Atenção ao Desinstalar ou Limpar Dados:</strong> Como o armazenamento é privado no aparelho, se você desinstalar o PW ou limpar os dados do aplicativo nas configurações do Android, o sistema apaga o histórico e as mídias locais junto.</li>
+            <li><strong>Como Salvar Tudo com Segurança (<code class="doc-code-inline">.pwbackup</code>):</strong> Antes de trocar de celular ou formatar o PC, abra <em>Configurações &rarr; Sobre o PW &rarr; Armazenamento &amp; Backup</em> e clique em <strong>Exportar Backup</strong>. Você pode incluir suas mídias locais e proteger o arquivo com senha (criptografia <strong>AES-GCM 256-bit</strong>). No novo aparelho, basta importar o arquivo <code class="doc-code-inline">.pwbackup</code> na mesma tela para restaurar tudo.</li>
+          </ul>
+        </article>
+
+        <article class="doc-card help-topic-card" id="limite-sessoes">
+          <h2>9. Segurança da Conta: Limite de 3 Sessões Simultâneas</h2>
+          <p>
+            Para proteger sua conta contra compartilhamento indevido ou acessos não autorizados, o PW permite manter até <strong>3 dispositivos conectados ao mesmo tempo</strong> (por exemplo: computador, celular e navegador).
+          </p>
+          <ul class="doc-list">
+            <li><strong>Mesmo aparelho conta como 1 sessão:</strong> Atualizar a página (<code class="doc-code-inline">F5</code>) ou abrir mais de uma aba no mesmo navegador reutiliza a mesma sessão e não consome vagas extras.</li>
+            <li><strong>O que fazer ao atingir o limite no 4º aparelho:</strong> O novo login é bloqueado automaticamente por segurança. Basta clicar em <strong>Sair</strong> em um dos outros dispositivos já conectados para liberar a vaga na hora e entrar normalmente.</li>
+          </ul>
         </article>
       </div>
     </div>

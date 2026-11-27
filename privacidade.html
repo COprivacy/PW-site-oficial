@@ -78,7 +78,7 @@
         <div class="doc-sidebar-title">Seções</div>
         <ul class="doc-nav-list">
           <li><a href="#dados-conta">1. Dados de Conta e Perfil</a></li>
-          <li><a href="#mensagens-efemeras">2. Mensagens Efêmeras &amp; Cache Local</a></li>
+          <li><a href="#mensagens-efemeras">2. Mensagens, Mídias &amp; Cofre Local</a></li>
           <li><a href="#chamadas-webrtc">3. Voz, Vídeo &amp; Tela (WebRTC)</a></li>
           <li><a href="#atividade-local">4. Detecção de Jogos &amp; Preferências</a></li>
           <li><a href="#logs-sistema">5. Logs Técnicos no Dispositivo</a></li>
@@ -94,20 +94,22 @@
             Para autenticar sua conta e permitir que amigos encontrem você no PW, armazenamos apenas os dados essenciais de perfil protegidos por políticas de acesso por linha (<strong>Row Level Security — RLS</strong>):
           </p>
           <ul class="doc-list">
-            <li><strong>Autenticação:</strong> Endereço de e-mail e credenciais criptografadas para login e recuperação de sessão.</li>
+            <li><strong>Autenticação &amp; Proteção de Sessões:</strong> Endereço de e-mail e credenciais criptografadas para login, verificação por código de segurança e controle de até <strong>3 sessões simultâneas</strong> por conta para prevenir acessos não autorizados.</li>
             <li><strong>Perfil Gamer (<code class="doc-code-inline">profiles</code>):</strong> Nome de usuário (<code class="doc-code-inline">@username</code>), apelido de exibição, avatar escolhido (otimizado localmente em até 384px antes do envio), status personalizado, estado online/offline e seu identificador único <strong>Gamer ID (<code class="doc-code-inline">PW-XXXX</code>)</strong>.</li>
             <li><strong>Conexões Sociais (<code class="doc-code-inline">friend_requests</code>):</strong> Registros das solicitações e vínculos de amizade enviados ou aceitos por você.</li>
           </ul>
         </article>
 
         <article class="doc-card" id="mensagens-efemeras">
-          <h2>2. Mensagens Efêmeras (Sem Banco de Histórico na Nuvem)</h2>
+          <h2>2. Mensagens Efêmeras, Mídias e Cofre Privado Local</h2>
           <div class="doc-highlight-box">
-            <strong>Diferencial do PW:</strong> As mensagens trocadas nos servidores e conversas diretas <strong>não são gravadas permanentemente no banco de dados da nuvem</strong>.
+            <strong>Diferencial do PW:</strong> As mensagens trocadas em conversas diretas e as mídias locais <strong>não ficam arquivadas permanentemente na nuvem</strong> — tudo permanece sob seu controle no próprio dispositivo.
           </div>
           <ul class="doc-list" style="margin-top: 0.9rem;">
-            <li><strong>Entrega em Tempo Real:</strong> O chat trafega de forma efêmera por canais seguros WebSockets (Realtime) enquanto os participantes estão conectados.</li>
-            <li><strong>Armazenamento Local:</strong> O histórico recente dos seus servidores, canais e preferências visuais fica salvo localmente na sua própria máquina no arquivo <code class="doc-code-inline">pw-local-database.json</code> (dentro da pasta de dados do usuário no Windows) ou no armazenamento local do navegador.</li>
+            <li><strong>Entrega em Tempo Real:</strong> O chat trafega por canais seguros WebSockets (Realtime) enquanto os participantes estão conectados, usando fila temporária apenas para entregar mensagens enviadas enquanto o destinatário está offline.</li>
+            <li><strong>Windows Desktop &amp; Web:</strong> O histórico recente das suas conversas, preferências e mídias locais fica gravado na sua máquina (<code class="doc-code-inline">pw-local-database.json</code> e pasta privada de mídia no Windows, ou armazenamento local protegido do navegador).</li>
+            <li><strong>Android (Cofre Interno Privado):</strong> No aplicativo Android, todas as conversas, fotos, vídeos, áudios e documentos recebidos ficam isolados no <strong>armazenamento interno privado (sandbox)</strong> do PW. Por segurança, o aplicativo <strong>não</strong> expõe arquivos em pastas públicas como <code class="doc-code-inline">Android/media/</code>, não polui a Galeria automaticamente e impede que outros aplicativos acessem suas mídias.</li>
+            <li><strong>Backup Portátil (<code class="doc-code-inline">.pwbackup</code>):</strong> Como os dados locais ficam no cofre privado do aparelho e são removidos pelo sistema caso você desinstale o aplicativo ou limpe os dados, o PW oferece exportação e restauração de backup portátil <code class="doc-code-inline">.pwbackup</code> diretamente nas Configurações, com criptografia opcional <strong>AES-GCM 256-bit</strong> protegida por senha.</li>
           </ul>
         </article>
 
@@ -158,8 +160,9 @@
           </p>
           <ul class="doc-list">
             <li>Editar seu nome de exibição, foto de perfil, status e ocultar sua atividade de jogo diretamente nas Configurações do PW.</li>
-            <li>Apagar seus dados locais removendo os arquivos em <code class="doc-code-inline">%APPDATA%</code> ou desinstalando o PW pelo Painel do Windows.</li>
-            <li>Encerrar sua sessão ou solicitar remoção definitiva dos registros de conta e perfil pelos canais oficiais da Pavisoft Sistemas no GitHub (<a href="https://github.com/COprivacy" target="_blank" rel="noopener noreferrer" style="color: var(--pw-purple-light); text-decoration: underline;">@COprivacy</a>).</li>
+            <li>Apagar seus dados locais removendo os arquivos em <code class="doc-code-inline">%APPDATA%</code> no Windows, desinstalando o aplicativo ou limpando o armazenamento interno do PW nas configurações do Android.</li>
+            <li>Exportar suas conversas e mídias locais em arquivo <code class="doc-code-inline">.pwbackup</code> antes de trocar ou formatar o aparelho.</li>
+            <li>Encerrar sua sessão ou excluir definitivamente sua conta diretamente nas <em>Configurações do PW</em>, pela página oficial de exclusão ou pelo suporte da Pavisoft Sistemas (<a href="mailto:atendimento.pavisoft@gmail.com" style="color: var(--pw-purple-light); text-decoration: underline;">atendimento.pavisoft@gmail.com</a>).</li>
           </ul>
         </article>
       </div>
