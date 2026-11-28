@@ -326,7 +326,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ----------------------------------------------------
-  // 5. Simulador Interativo Discord / PW Client
+  // 5. Simulador Interativo do Cliente PW
   // ----------------------------------------------------
   const svgIcons = {
     flame: `<svg class="pw-icon pw-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>`,
@@ -401,7 +401,7 @@ document.addEventListener('DOMContentLoaded', () => {
           isBot: true,
           time: 'Hoje às 20:50',
           avatar: 'assets/images/logo-pw.jpg',
-          text: '<strong>Versão oficial v1.1.6 publicada!</strong><br>• Nova <strong>Loja Oficial PW & Inventário</strong> integrada em tempo real.<br>• 6 estilos de Nameplates animados (Placa Neon, Cyber HUD, Chamas, Chroma RGB, Imperial 24K) e 8 animações de Molduras de Avatar.<br>• Presença online/offline em tempo real aprimorada e cosméticos visíveis no chat, servidores e chamadas.',
+          text: '<strong>Versão oficial v1.2.3 publicada!</strong><br>• Novo <strong>Explorar Comunidades PW</strong> com vitrine VIP de Impulsos (Pro, Destaque PW e Mega Vitrine Ouro 24K).<br>• <strong>18 Efeitos de Perfil 60 FPS</strong> + <strong>6 Temas exclusivos</strong> (Masculino &amp; Feminino) e Missões gratuitas em PW Coins.<br>• Notificações Android com foto real, resposta direta instantânea e proteção de até 3 sessões simultâneas.',
           reactions: [{ type: 'rocket', count: 168 }, { type: 'heart', count: 112 }]
         }
       ]
