@@ -397,7 +397,7 @@ document.addEventListener('DOMContentLoaded', () => {
       topic: 'Novidades oficiais, atualizações de recursos e eventos da comunidade PW.',
       messages: [
         {
-          author: 'Equipe PW & COprivacy',
+          author: 'Equipe PW Oficial',
           isBot: true,
           time: 'Hoje às 20:50',
           avatar: 'assets/images/logo-pw.jpg',

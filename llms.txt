@@ -5,7 +5,7 @@
 ## Dados Oficiais (v1.2.3)
 - Site Oficial: https://pwchat.com.br/
 - Web App Oficial: https://pw-oficial.web.app/
-- Downloads Windows (Instalador & Portátil 64-bit): https://github.com/COprivacy/PW-chat-jogo/releases/latest
+- Downloads Windows (Instalador & Portátil 64-bit): https://pwchat.com.br/
 - Plataformas: Windows 10/11 (64-bit), Web App completo (Chrome, Edge, Firefox, Safari), Android nativo v1.2.3 (em lançamento na Google Play) e iOS via PWA.
 - Idiomas suportados: Português (Brasil), Inglês e Espanhol.
 - Preço: 100% gratuito para usar (servidores ilimitados, voz HD, 1080p 60 FPS e Missões gratuitas em PW Coins); planos PW Nitro opcionais.
