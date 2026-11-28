@@ -1,6 +1,6 @@
 /**
  * PW - Conversar, Jogar e Fazer Amizades
- * JavaScript Interativo & Simulador de Cliente Discord/PW
+ * JavaScript Interativo & Simulador de Cliente PW
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const now = audioCtx.currentTime;
 
       if (type === 'message') {
-        // Pop duplo característico de mensagem do PW/Discord
+        // Pop duplo característico de mensagem do PW
         const osc = audioCtx.createOscillator();
         const gain = audioCtx.createGain();
         osc.type = 'sine';
@@ -640,15 +640,15 @@ document.addEventListener('DOMContentLoaded', () => {
   // ----------------------------------------------------
   const GITHUB_RELEASE_API = 'https://api.github.com/repos/COprivacy/PW-chat-jogo/releases/latest';
   const releaseInfo = {
-    tag: 'v1.1.6',
-    version: '1.1.6',
-    setupName: 'PW-Setup-1.1.6.exe',
-    setupSize: '126.7 MB',
-    setupUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.1.6/PW-Setup-1.1.6.exe',
-    portableName: 'PW-1.1.6.exe',
-    portableSize: '104.8 MB',
-    portableUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.1.6/PW-1.1.6.exe',
-    releasePageUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/tag/v1.1.6',
+    tag: 'v1.2.3',
+    version: '1.2.3',
+    setupName: 'PW-Setup-1.2.3.exe',
+    setupSize: '109.4 MB',
+    setupUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.3/PW-Setup-1.2.3.exe',
+    portableName: 'PW-1.2.3.exe',
+    portableSize: '99.9 MB',
+    portableUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.3/PW-1.2.3.exe',
+    releasePageUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/tag/v1.2.3',
   };
 
   const downloadModal = document.getElementById('downloadModal');
@@ -703,9 +703,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (typeof channelData !== 'undefined' && channelData['anuncios'] && channelData['anuncios'].messages[0]) {
       channelData['anuncios'].messages[0].text =
         `<strong>Versão oficial ${releaseInfo.tag} publicada!</strong><br>` +
-        `• Nova Loja Oficial PW & Inventário com molduras animadas, efeitos de perfil, nameplates e insígnias.<br>` +
-        `• Instalador Windows 64-bit (${releaseInfo.setupName}) disponível no site.<br>` +
-        `• Sincronização em tempo real e sistema automático de atualizações integrado.<br>` +
+        `• Novo Explorar Comunidades PW com vitrine VIP de Impulsos (Pro, Destaque PW e Mega Vitrine Ouro 24K) e convites ativos 24h.<br>` +
+        `• 18 Efeitos de Perfil 60 FPS + 6 novos Temas exclusivos (Masculino &amp; Feminino) na Loja PW.<br>` +
+        `• Instalador Windows 64-bit (${releaseInfo.setupName}), Web App completo e Android nativo em lançamento.<br>` +
         `Obrigado por fazerem parte dessa jornada!`;
     }
   }

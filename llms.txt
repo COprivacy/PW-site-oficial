@@ -1,0 +1,28 @@
+# PW - Conversar, jogar e fazer amizades (pwchat.com.br)
+
+> Plataforma brasileira de comunicação gamer e comunitária desenvolvida pela Pavisoft Sistemas. Gratuita, multiplataforma, com servidores na nuvem, voz HD de baixa latência, transmissão 1080p 60 FPS sem limite de tempo e economia transparente de personalização.
+
+## Dados Oficiais (v1.2.3)
+- Site Oficial: https://pwchat.com.br/
+- Web App Oficial: https://pw-oficial.web.app/
+- Downloads Windows (Instalador & Portátil 64-bit): https://github.com/COprivacy/PW-chat-jogo/releases/latest
+- Plataformas: Windows 10/11 (64-bit), Web App completo (Chrome, Edge, Firefox, Safari), Android nativo v1.2.3 (em lançamento na Google Play) e iOS via PWA.
+- Idiomas suportados: Português (Brasil), Inglês e Espanhol.
+- Preço: 100% gratuito para usar (servidores ilimitados, voz HD, 1080p 60 FPS e Missões gratuitas em PW Coins); planos PW Nitro opcionais.
+
+## Principais Recursos Reais
+- **Transmissão de Tela 1080p / 60 FPS Grátis:** Sem limite de tempo, com captura de janela ou tela inteira e áudio do jogo separado.
+- **Voz HD de Baixa Latência:** Codec Opus (12-15ms), Ativação por Voz (VAD), Push-to-Talk, volume individual (0-200%), Filtro Estúdio IA (DSP) e fallback TURN automático para redes CGNAT.
+- **Explorar Comunidades PW & Vitrine VIP:** Diretório público na nuvem com 8 categorias, busca, convites `PW-XXXXX` ativos 24h mesmo com o dono offline, contagem real de membros e Impulsos VIP (Pro 7d, Destaque PW 15d e Mega Vitrine Ouro 24K 30d).
+- **Loja Oficial PW & Missões Gratuitas:** Check-in diário e missões semanais/conquistas que dão PW Coins gratuitamente, 18 Efeitos de Perfil animados em 60 FPS (que preservam a foto de perfil), 6 Temas de Perfil exclusivos (3 Masculinos + 3 Femininos), molduras animadas, nameplates e insígnias.
+- **PW Nitro (Basic, Booster e Ultimate):** PW Coins mensais automáticos, descontos de 10% a 25% na Loja e nos Impulsos, +15% a +40% nas Missões, kits cosméticos exclusivos, Mesa de Som expandida e Turbo P2P de até 250 MB.
+- **Privacidade & Segurança:** Criptografia SSL/TLS 1.3 + DTLS/SRTP, notificações nativas Android com foto real e resposta direta, cofre local privado, backup criptografado `.pwbackup` (AES-GCM 256-bit) e limite de até 3 sessões simultâneas.
+
+## Páginas Oficiais
+- Início: https://pwchat.com.br/
+- Central de Ajuda: https://pwchat.com.br/ajuda.html
+- Status do Sistema: https://pwchat.com.br/status.html
+- Política de Privacidade: https://pwchat.com.br/privacidade.html
+- Termos de Serviço: https://pwchat.com.br/termos.html
+- Diretrizes da Comunidade: https://pwchat.com.br/diretrizes.html
+- Transparência: https://pwchat.com.br/transparencia.html
