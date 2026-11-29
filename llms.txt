@@ -2,16 +2,16 @@
 
 > Plataforma brasileira de comunicação gamer e comunitária desenvolvida pela Pavisoft Sistemas. Gratuita, multiplataforma, com servidores na nuvem, voz HD de baixa latência, transmissão 1080p 60 FPS sem limite de tempo e economia transparente de personalização.
 
-## Dados Oficiais (v1.2.4)
+## Dados Oficiais (v1.2.5)
 - Site Oficial: https://pwchat.com.br/
 - Web App Oficial: https://pw-oficial.web.app/
 - Downloads Windows (Instalador & Portátil 64-bit): https://pwchat.com.br/
-- Plataformas: Windows 10/11 (64-bit), Web App completo (Chrome, Edge, Firefox, Safari), Android nativo v1.2.4 (em lançamento na Google Play) e iOS via PWA.
+- Plataformas: Windows 10/11 (64-bit), Web App completo (Chrome, Edge, Firefox, Safari), Android nativo v1.2.5 (em lançamento na Google Play) e iOS via PWA.
 - Idiomas suportados: Português (Brasil), Inglês e Espanhol.
 - Preço: 100% gratuito para usar (servidores ilimitados, voz HD, 1080p 60 FPS e Missões gratuitas em PW Coins); planos PW Nitro opcionais.
 
 ## Principais Recursos Reais
-- **Transmissão de Tela 1080p / 60 FPS Grátis:** Sem limite de tempo, com captura de janela ou tela inteira e áudio do jogo separado.
+- **Transmissão de Tela 1080p / 60 FPS Grátis (Adaptativa P2P):** Sem limite de tempo, com qualidade máxima em calls de até 4 pessoas e adaptação automática de resolução, FPS e bitrate em salas maiores, com captura de janela ou tela inteira e áudio do jogo separado.
 - **Voz HD de Baixa Latência:** Codec Opus (12-15ms), Ativação por Voz (VAD), Push-to-Talk, volume individual (0-200%), Filtro Estúdio IA (DSP) e fallback TURN automático para redes CGNAT.
 - **Explorar Comunidades PW & Vitrine VIP:** Diretório público na nuvem com 8 categorias, busca, convites `PW-XXXXX` ativos 24h mesmo com o dono offline, contagem real de membros e Impulsos VIP (Pro 7d, Destaque PW 15d e Mega Vitrine Ouro 24K 30d).
 - **Loja Oficial PW & Missões Gratuitas:** Check-in diário e missões semanais/conquistas que dão PW Coins gratuitamente, 18 Efeitos de Perfil animados em 60 FPS (que preservam a foto de perfil), 6 Temas de Perfil exclusivos (3 Masculinos + 3 Femininos), molduras animadas, nameplates e insígnias.

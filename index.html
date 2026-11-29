@@ -40,7 +40,7 @@
         "downloadUrl": "https://pwchat.com.br/",
         "applicationCategory": "CommunicationApplication",
         "operatingSystem": "Windows 10, Windows 11, Web, Android, iOS (PWA)",
-        "softwareVersion": "1.2.4",
+        "softwareVersion": "1.2.5",
         "inLanguage": ["pt-BR", "en", "es"],
         "publisher": {
           "@type": "Organization",
@@ -53,7 +53,7 @@
           "priceCurrency": "BRL"
         },
         "featureList": [
-          "Transmissão de tela 1080p 60 FPS grátis sem limite de tempo",
+          "Transmissão de tela 1080p 60 FPS grátis sem limite de tempo (até 4 pessoas na call, com adaptação automática em salas maiores)",
           "Salas de voz HD com codec Opus (12-15ms), VAD, Push-to-Talk e Filtro Estúdio IA",
           "Explorar Comunidades PW com diretório público na nuvem, convites PW-XXXXX ativos 24h e Impulsos VIP (Pro, Destaque e Mega Vitrine)",
           "Loja Oficial PW com Missões diárias gratuitas em PW Coins, 18 Efeitos de Perfil 60 FPS, 6 Temas exclusivos (Masculino e Feminino), molduras animadas, nameplates e insígnias",
@@ -86,7 +86,7 @@
             "name": "Posso usar o PW no celular e no PC?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sim! O PW oferece cliente nativo para Windows (instalador e portátil), Web App completo no navegador, suporte PWA no iOS e aplicativo nativo Android v1.2.4 em lançamento na Google Play com notificações com foto real e resposta direta."
+              "text": "Sim! O PW oferece cliente nativo para Windows (instalador e portátil), Web App completo no navegador, suporte PWA no iOS e aplicativo nativo Android v1.2.5 em lançamento na Google Play com notificações com foto real e resposta direta."
             }
           },
           {
@@ -192,7 +192,7 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.949-1.801"/></svg>
               <div>
                 <span>Baixar para Windows</span>
-                <span class="hero-btn-subtext" id="heroWinSubtext">Versão 1.2.4 • 64-bit • Grátis</span>
+                <span class="hero-btn-subtext" id="heroWinSubtext">Versão 1.2.5 • 64-bit • Grátis</span>
               </div>
             </a>
 
@@ -974,7 +974,7 @@
           </div>
           <div class="download-card-bottom">
             <button class="btn btn-primary btn-glow" data-download-platform="Windows" id="winCardDownloadBtn">Baixar .EXE</button>
-            <span class="download-meta" id="winDownloadMeta">Versão 1.2.4 • 109.4 MB</span>
+            <span class="download-meta" id="winDownloadMeta">Versão 1.2.5 • 109.4 MB</span>
           </div>
         </div>
 
@@ -985,7 +985,7 @@
               <svg width="42" height="42" viewBox="0 0 24 24" fill="currentColor"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5896 8.3585 13.8566 8 12 8s-3.5896.3585-5.1368.9507L4.8409 5.4477a.416.416 0 00-.5676-.1521.416.416 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/></svg>
             </div>
             <h3 class="download-title">Android <span class="coming-soon-badge">Google Play</span></h3>
-            <p class="download-sub">Android 8.0+ • App nativo v1.2.4 em lançamento</p>
+            <p class="download-sub">Android 8.0+ • App nativo v1.2.5 em lançamento</p>
           </div>
           <div class="download-card-bottom">
             <a href="https://pw-oficial.web.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-open-web">Abrir no Android agora</a>
@@ -1080,7 +1080,7 @@
             <svg class="pw-icon pw-icon-sm faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer">
-            O PW conta com <strong>Certificado SSL/TLS 1.3 de 256-Bits (Let's Encrypt / TLS 1.3)</strong>. Isso significa que todo o tráfego, chamadas de voz e transmissões são criptografados de ponta a ponta sem intermediários, impedindo qualquer interceptação e garantindo privacidade total.
+            O PW conta com <strong>Certificado SSL/TLS 1.3 de 256-Bits (Let's Encrypt)</strong> em todo o tráfego, <strong>chamadas de voz e tela criptografadas ponto a ponto (DTLS-SRTP)</strong>, isolamento de acesso por conta (RLS), gerenciador de até 3 dispositivos conectados e <strong>backup criptografado local (.pwbackup em AES-256-GCM)</strong>.
           </div>
         </div>
 
@@ -1091,7 +1091,7 @@
             <svg class="pw-icon pw-icon-sm faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer">
-            Sim! O <strong>Web App completo</strong> funciona imediatamente em qualquer navegador de celular (inclusive como <strong>PWA instalável no iOS/iPhone</strong>), o aplicativo oficial para <strong>Windows</strong> já está disponível para download, e o app nativo para <strong>Android (v1.2.4)</strong> está em fase final de lançamento na <strong>Google Play</strong> com notificações com foto real e resposta direta.
+            Sim! O <strong>Web App completo</strong> funciona imediatamente em qualquer navegador de celular (inclusive como <strong>PWA instalável no iOS/iPhone</strong>), o aplicativo oficial para <strong>Windows</strong> já está disponível para download, e o app nativo para <strong>Android (v1.2.5)</strong> está em fase final de lançamento na <strong>Google Play</strong> com notificações com foto real e resposta direta.
           </div>
         </div>
 
@@ -1203,7 +1203,7 @@
     <div class="modal-card">
       <button class="modal-close-btn" id="modalCloseBtn" aria-label="Fechar Modal">&times;</button>
       <img src="assets/images/logo-app.jpg" alt="PW Logo" class="modal-icon">
-      <div class="modal-version-pill" id="modalReleaseBadge">Versão Oficial • v1.2.4</div>
+      <div class="modal-version-pill" id="modalReleaseBadge">Versão Oficial • v1.2.5</div>
       <h3 style="font-size: 1.4rem; font-weight: 800; color: #fff; margin-bottom: 0.45rem;">Download do PW</h3>
       <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 1.1rem;">
         Preparando o instalador oficial para <strong id="modalPlatformName" style="color: #fff;">Windows (64-bit)</strong> com aceleração por hardware e áudio HD.
@@ -1212,7 +1212,7 @@
       <div class="modal-file-info">
         <div class="modal-file-row">
           <span class="modal-file-label">Arquivo:</span>
-          <strong id="modalFileName" style="color: #fff;">PW-Setup-1.2.4.exe</strong>
+          <strong id="modalFileName" style="color: #fff;">PW-Setup-1.2.5.exe</strong>
         </div>
         <div class="modal-file-row">
           <span class="modal-file-label">Tamanho:</span>
@@ -1220,14 +1220,14 @@
         </div>
       </div>
 
-      <a href="https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.4/PW-Setup-1.2.4.exe" class="btn btn-primary btn-glow" id="modalDownloadAction" style="width: 100%; margin-bottom: 0.85rem;" rel="noopener noreferrer">
+      <a href="https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.5/PW-Setup-1.2.5.exe" class="btn btn-primary btn-glow" id="modalDownloadAction" style="width: 100%; margin-bottom: 0.85rem;" rel="noopener noreferrer">
         <span>Baixar Instalador Oficial (.EXE)</span>
       </a>
 
       <div class="modal-download-status" id="modalDownloadStatus" aria-live="polite"></div>
 
       <div class="modal-secondary-actions">
-        <a href="https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.4/PW-1.2.4.exe" id="modalPortableLink" class="modal-secondary-link" rel="noopener noreferrer">
+        <a href="https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.5/PW-1.2.5.exe" id="modalPortableLink" class="modal-secondary-link" rel="noopener noreferrer">
           Versão Portátil (.exe • <span id="modalPortableSize">99.9 MB</span>)
         </a>
       </div>
