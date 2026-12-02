@@ -401,7 +401,7 @@ document.addEventListener('DOMContentLoaded', () => {
           isBot: true,
           time: 'Hoje às 20:50',
           avatar: 'assets/images/logo-pw.jpg',
-          text: '<strong>Versão oficial v1.2.5 publicada!</strong><br>• <strong>Transmissão de tela adaptativa P2P:</strong> 1080p 60 FPS em calls de até 4 pessoas e ajuste automático suave em salas maiores.<br>• <strong>Gerenciador de Dispositivos Conectados (3 sessões):</strong> desconecte outros aparelhos em 1 clique nas Configurações ou no login.<br>• <strong>Áudio &amp; toques renovados</strong> + novo indicador transparente de privacidade nas DMs com atalho para <code style="color:#c4b5fd">.pwbackup</code>.',
+          text: '<strong>Versão oficial v1.2.6 publicada!</strong><br>• <strong>Novo Tema Claro (Modo Dia):</strong> visual leve de alto contraste em Configurações e na tela de login.<br>• <strong>DMs completas:</strong> confirmações de entrega e leitura (<strong>✓✓ azul</strong> com privacidade recíproca), <strong>Visto por último</strong> e balão flutuante temporário de Status Personalizado e Jogando agora.<br>• <strong>Câmera PW no chat</strong> (foto e vídeo na hora) + <strong>chamadas de vídeo Celular ↔ PC</strong> corrigidas com troca de câmera frontal/traseira.',
           reactions: [{ type: 'rocket', count: 168 }, { type: 'heart', count: 112 }]
         }
       ]
@@ -640,15 +640,15 @@ document.addEventListener('DOMContentLoaded', () => {
   // ----------------------------------------------------
   const GITHUB_RELEASE_API = 'https://api.github.com/repos/COprivacy/PW-chat-jogo/releases/latest';
   const releaseInfo = {
-    tag: 'v1.2.5',
-    version: '1.2.5',
-    setupName: 'PW-Setup-1.2.5.exe',
+    tag: 'v1.2.6',
+    version: '1.2.6',
+    setupName: 'PW-Setup-1.2.6.exe',
     setupSize: '109.4 MB',
-    setupUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.5/PW-Setup-1.2.5.exe',
-    portableName: 'PW-1.2.5.exe',
-    portableSize: '99.9 MB',
-    portableUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.5/PW-1.2.5.exe',
-    releasePageUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/tag/v1.2.5',
+    setupUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.6/PW-Setup-1.2.6.exe',
+    portableName: 'PW-1.2.6.exe',
+    portableSize: '100.0 MB',
+    portableUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.6/PW-1.2.6.exe',
+    releasePageUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/tag/v1.2.6',
   };
 
   const downloadModal = document.getElementById('downloadModal');
