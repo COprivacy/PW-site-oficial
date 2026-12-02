@@ -2172,6 +2172,89 @@ img {
   color: var(--pw-purple-light);
 }
 
+.store-official-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-full);
+  background: rgba(14, 165, 233, 0.16);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  color: #7dd3fc;
+}
+
+.btn-ms-store {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  background: linear-gradient(145deg, rgba(16, 22, 38, 0.96) 0%, rgba(10, 14, 26, 0.98) 100%);
+  color: #ffffff;
+  border: 1px solid rgba(56, 189, 248, 0.48);
+  border-radius: var(--radius-full);
+  min-height: 56px;
+  padding: 0.72rem 1.45rem;
+  font-weight: 700;
+  text-align: left;
+  text-decoration: none;
+  transition: var(--transition);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35), 0 0 18px rgba(14, 165, 233, 0.18);
+}
+
+.btn-ms-store:hover {
+  transform: translateY(-2px);
+  border-color: rgba(125, 211, 252, 0.85);
+  background: linear-gradient(145deg, rgba(22, 32, 56, 0.98) 0%, rgba(14, 21, 38, 0.98) 100%);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 26px rgba(56, 189, 248, 0.32);
+  color: #ffffff;
+}
+
+.btn-ms-store-label {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.btn-ms-store-eyebrow {
+  font-size: 0.66rem;
+  font-weight: 500;
+  color: #94a3b8;
+  letter-spacing: 0.02em;
+}
+
+.btn-ms-store-name {
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.download-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  width: 100%;
+}
+
+.download-alt-link {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #cbd5e1;
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.download-alt-link:hover {
+  color: #ffffff;
+  border-color: rgba(168, 85, 247, 0.55);
+  background: rgba(139, 92, 246, 0.12);
+}
+
 .download-sub {
   font-size: 0.85rem;
   color: var(--text-muted);

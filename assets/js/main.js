@@ -401,7 +401,7 @@ document.addEventListener('DOMContentLoaded', () => {
           isBot: true,
           time: 'Hoje às 20:50',
           avatar: 'assets/images/logo-pw.jpg',
-          text: '<strong>Versão oficial v1.2.6 publicada!</strong><br>• <strong>Novo Tema Claro (Modo Dia):</strong> visual leve de alto contraste em Configurações e na tela de login.<br>• <strong>DMs completas:</strong> confirmações de entrega e leitura (<strong>✓✓ azul</strong> com privacidade recíproca), <strong>Visto por último</strong> e balão flutuante temporário de Status Personalizado e Jogando agora.<br>• <strong>Câmera PW no chat</strong> (foto e vídeo na hora) + <strong>chamadas de vídeo Celular ↔ PC</strong> corrigidas com troca de câmera frontal/traseira.',
+          text: '<strong>Versão oficial v1.2.6 publicada — agora também na Microsoft Store!</strong><br>• <strong>Microsoft Store (Windows):</strong> instale oficialmente sem aviso SmartScreen e com atualizações automáticas.<br>• <strong>Novo Tema Claro (Modo Dia):</strong> visual leve de alto contraste em Configurações e na tela de login.<br>• <strong>DMs completas:</strong> confirmações de entrega e leitura (<strong>✓✓ azul</strong>), <strong>Visto por último</strong>, balão flutuante de status/jogo, <strong>Câmera PW no chat</strong> e videochamadas Celular ↔ PC corrigidas.',
           reactions: [{ type: 'rocket', count: 168 }, { type: 'heart', count: 112 }]
         }
       ]

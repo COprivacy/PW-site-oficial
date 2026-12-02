@@ -37,7 +37,12 @@
         "name": "PW - Conversar, jogar e fazer amizades",
         "alternateName": "PW Chat",
         "url": "https://pwchat.com.br/",
-        "downloadUrl": "https://pwchat.com.br/",
+        "downloadUrl": "https://apps.microsoft.com/detail/9pm3tks4rv6s",
+        "installUrl": "https://apps.microsoft.com/detail/9pm3tks4rv6s",
+        "sameAs": [
+          "https://apps.microsoft.com/detail/9pm3tks4rv6s",
+          "https://github.com/COprivacy/PW-chat-jogo"
+        ],
         "applicationCategory": "CommunicationApplication",
         "operatingSystem": "Windows 10, Windows 11, Web, Android, iOS (PWA)",
         "softwareVersion": "1.2.6",
@@ -87,7 +92,7 @@
             "name": "Posso usar o PW no celular e no PC?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sim! O PW oferece cliente nativo para Windows (instalador e portátil), Web App completo no navegador, suporte PWA no iOS e aplicativo nativo Android v1.2.6 em lançamento na Google Play com notificações com foto real e resposta direta."
+              "text": "Sim! O PW está disponível oficialmente na Microsoft Store para Windows (além do instalador .exe e portátil), no Web App completo no navegador, como PWA no iOS e no aplicativo nativo Android v1.2.6 em lançamento na Google Play com notificações com foto real e resposta direta."
             }
           },
           {
@@ -189,23 +194,36 @@
 
         <div class="hero-cta-wrapper">
           <div class="hero-cta-buttons">
+            <a href="https://apps.microsoft.com/detail/9pm3tks4rv6s" target="_blank" rel="noopener noreferrer" class="btn-ms-store" id="heroMsStoreBtn">
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="1" y="1" width="10" height="10" fill="#f25022"/>
+                <rect x="13" y="1" width="10" height="10" fill="#7fba00"/>
+                <rect x="1" y="13" width="10" height="10" fill="#00a4ef"/>
+                <rect x="13" y="13" width="10" height="10" fill="#ffb900"/>
+              </svg>
+              <span class="btn-ms-store-label">
+                <span class="btn-ms-store-eyebrow">Disponível na</span>
+                <span class="btn-ms-store-name">Microsoft Store</span>
+              </span>
+            </a>
+
             <a href="#download" class="btn btn-primary btn-lg btn-glow" data-download-platform="Windows" id="heroDownloadBtn">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.949-1.801"/></svg>
               <div>
-                <span>Baixar para Windows</span>
+                <span>Baixar Instalador .EXE</span>
                 <span class="hero-btn-subtext" id="heroWinSubtext">Versão 1.2.6 • 64-bit • Grátis</span>
               </div>
             </a>
 
             <a href="https://pw-oficial.web.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg btn-open-web">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-              <span>Abrir o PW no Navegador</span>
+              <span>Abrir no Navegador</span>
             </a>
           </div>
 
           <div class="hero-platforms">
             <span>Disponível para:</span>
-            <strong>Windows (Instalador &amp; Portátil) • Web App Completo • Android (Google Play em lançamento) • iOS (PWA)</strong>
+            <strong>Windows (Microsoft Store, Instalador &amp; Portátil) • Web App Completo • Android (Google Play em lançamento) • iOS (PWA)</strong>
           </div>
         </div>
 
@@ -970,11 +988,14 @@
             <div class="download-platform-icon">
               <svg width="42" height="42" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.949-1.801"/></svg>
             </div>
-            <h3 class="download-title">Windows</h3>
-            <p class="download-sub">Windows 10 / 11 (64-bit)</p>
+            <h3 class="download-title">Windows <span class="store-official-badge">Microsoft Store</span></h3>
+            <p class="download-sub">Windows 10 / 11 (64-bit) • Oficial</p>
           </div>
           <div class="download-card-bottom">
-            <button class="btn btn-primary btn-glow" data-download-platform="Windows" id="winCardDownloadBtn">Baixar .EXE</button>
+            <div class="download-card-actions">
+              <a href="https://apps.microsoft.com/detail/9pm3tks4rv6s" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-glow" id="winStoreCardBtn">Baixar na Microsoft Store</a>
+              <button class="download-alt-link" data-download-platform="Windows" id="winCardDownloadBtn">Ou baixar instalador .EXE / Portátil</button>
+            </div>
             <span class="download-meta" id="winDownloadMeta">Versão 1.2.6 • 109.4 MB</span>
           </div>
         </div>
@@ -1092,7 +1113,7 @@
             <svg class="pw-icon pw-icon-sm faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-answer">
-            Sim! O <strong>Web App completo</strong> funciona imediatamente em qualquer navegador de celular (inclusive como <strong>PWA instalável no iOS/iPhone</strong>), o aplicativo oficial para <strong>Windows</strong> já está disponível para download, e o app nativo para <strong>Android (v1.2.6)</strong> está em fase final de lançamento na <strong>Google Play</strong> com notificações com foto real e resposta direta.
+            Sim! O <strong>Web App completo</strong> funciona imediatamente em qualquer navegador de celular (inclusive como <strong>PWA instalável no iOS/iPhone</strong>), o aplicativo oficial para <strong>Windows</strong> já está disponível na <strong>Microsoft Store</strong> (e em instalador .exe), e o app nativo para <strong>Android (v1.2.6)</strong> está em fase final de lançamento na <strong>Google Play</strong> com notificações com foto real e resposta direta.
           </div>
         </div>
 
@@ -1123,7 +1144,19 @@
           Junte-se a milhares de pessoas que já estão conversando, jogando e fazendo amizades todos os dias. Crie seu servidor em menos de 1 minuto!
         </p>
         <div class="cta-buttons">
-          <a href="#download" class="btn btn-primary btn-lg btn-glow" data-download-platform="Windows">Baixar Agora para Windows</a>
+          <a href="https://apps.microsoft.com/detail/9pm3tks4rv6s" target="_blank" rel="noopener noreferrer" class="btn-ms-store">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="1" y="1" width="10" height="10" fill="#f25022"/>
+              <rect x="13" y="1" width="10" height="10" fill="#7fba00"/>
+              <rect x="1" y="13" width="10" height="10" fill="#00a4ef"/>
+              <rect x="13" y="13" width="10" height="10" fill="#ffb900"/>
+            </svg>
+            <span class="btn-ms-store-label">
+              <span class="btn-ms-store-eyebrow">Oficial na</span>
+              <span class="btn-ms-store-name">Microsoft Store</span>
+            </span>
+          </a>
+          <a href="#download" class="btn btn-primary btn-lg btn-glow" data-download-platform="Windows">Baixar Instalador .EXE</a>
           <a href="https://pw-oficial.web.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg btn-open-web">Abrir no Navegador</a>
         </div>
       </div>
@@ -1152,7 +1185,8 @@
         <div>
           <h4 class="footer-col-title">Produto</h4>
           <ul class="footer-links">
-            <li><a href="#baixar">Baixar para PC</a></li>
+            <li><a href="https://apps.microsoft.com/detail/9pm3tks4rv6s" target="_blank" rel="noopener noreferrer">Microsoft Store (Oficial)</a></li>
+            <li><a href="#baixar">Baixar para PC (.EXE)</a></li>
             <li><a href="https://pw-oficial.web.app/" target="_blank" rel="noopener noreferrer">Web Client</a></li>
             <li><a href="#recursos">Salas de Voz HD</a></li>
             <li><a href="#recursos">Streaming 60 FPS</a></li>
@@ -1220,6 +1254,19 @@
           <strong id="modalFileSize" style="color: var(--pw-purple-light);">109.4 MB</strong>
         </div>
       </div>
+
+      <a href="https://apps.microsoft.com/detail/9pm3tks4rv6s" target="_blank" rel="noopener noreferrer" class="btn-ms-store" style="width: 100%; margin-bottom: 0.65rem;">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="1" y="1" width="10" height="10" fill="#f25022"/>
+          <rect x="13" y="1" width="10" height="10" fill="#7fba00"/>
+          <rect x="1" y="13" width="10" height="10" fill="#00a4ef"/>
+          <rect x="13" y="13" width="10" height="10" fill="#ffb900"/>
+        </svg>
+        <span class="btn-ms-store-label">
+          <span class="btn-ms-store-eyebrow">Recomendado • Sem aviso SmartScreen</span>
+          <span class="btn-ms-store-name">Baixar na Microsoft Store</span>
+        </span>
+      </a>
 
       <a href="https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.6/PW-Setup-1.2.6.exe" class="btn btn-primary btn-glow" id="modalDownloadAction" style="width: 100%; margin-bottom: 0.85rem;" rel="noopener noreferrer">
         <span>Baixar Instalador Oficial (.EXE)</span>
