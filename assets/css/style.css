@@ -2188,25 +2188,25 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.7rem;
-  background: linear-gradient(145deg, rgba(16, 22, 38, 0.96) 0%, rgba(10, 14, 26, 0.98) 100%);
+  gap: 0.72rem;
+  background: linear-gradient(135deg, rgba(16, 26, 48, 0.96) 0%, rgba(18, 16, 40, 0.98) 100%);
   color: #ffffff;
-  border: 1px solid rgba(56, 189, 248, 0.48);
+  border: 1.5px solid rgba(56, 189, 248, 0.55);
   border-radius: var(--radius-full);
-  min-height: 56px;
-  padding: 0.72rem 1.45rem;
+  min-height: 58px;
+  padding: 0.72rem 1.55rem;
   font-weight: 700;
   text-align: left;
   text-decoration: none;
   transition: var(--transition);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35), 0 0 18px rgba(14, 165, 233, 0.18);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4), 0 0 26px rgba(56, 189, 248, 0.28);
 }
 
 .btn-ms-store:hover {
   transform: translateY(-2px);
-  border-color: rgba(125, 211, 252, 0.85);
-  background: linear-gradient(145deg, rgba(22, 32, 56, 0.98) 0%, rgba(14, 21, 38, 0.98) 100%);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), 0 0 26px rgba(56, 189, 248, 0.32);
+  border-color: rgba(125, 211, 252, 0.92);
+  background: linear-gradient(135deg, rgba(22, 36, 66, 0.98) 0%, rgba(28, 22, 58, 0.98) 100%);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.48), 0 0 34px rgba(56, 189, 248, 0.42);
   color: #ffffff;
 }
 
@@ -2217,16 +2217,49 @@ img {
 }
 
 .btn-ms-store-eyebrow {
-  font-size: 0.66rem;
+  font-size: 0.67rem;
   font-weight: 500;
   color: #94a3b8;
   letter-spacing: 0.02em;
 }
 
 .btn-ms-store-name {
-  font-size: 0.94rem;
+  font-size: 0.96rem;
   font-weight: 800;
   color: #ffffff;
+}
+
+.btn-gplay-soon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.72rem;
+  background: rgba(16, 18, 30, 0.78);
+  color: #e2e8f0;
+  border: 1px dashed rgba(168, 85, 247, 0.45);
+  border-radius: var(--radius-full);
+  min-height: 58px;
+  padding: 0.72rem 1.3rem;
+  font-weight: 700;
+  text-align: left;
+  text-decoration: none;
+  cursor: default;
+  user-select: none;
+  opacity: 0.92;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+}
+
+.btn-gplay-soon-tag {
+  font-size: 0.62rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.22rem 0.55rem;
+  border-radius: var(--radius-full);
+  background: rgba(245, 158, 11, 0.16);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  color: #fcd34d;
+  white-space: nowrap;
 }
 
 .download-card-actions {
