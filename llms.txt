@@ -2,12 +2,13 @@
 
 > Plataforma brasileira de comunicação gamer e comunitária desenvolvida pela Pavisoft Sistemas. Gratuita, multiplataforma, com servidores na nuvem, voz HD de baixa latência, transmissão 1080p 60 FPS sem limite de tempo e economia transparente de personalização.
 
-## Dados Oficiais (v1.2.6)
+## Dados Oficiais (v1.2.11)
 - Site Oficial: https://pwchat.com.br/
 - Web App Oficial: https://pw-oficial.web.app/
 - Microsoft Store (Oficial Windows 10/11): https://apps.microsoft.com/detail/9pm3tks4rv6s
+- Google Play (Oficial Android): https://play.google.com/store/apps/details?id=com.pavisoft.pw
 - Downloads Windows (.exe Instalador & Portátil 64-bit): https://pwchat.com.br/
-- Plataformas: Windows 10/11 (Microsoft Store oficial, Instalador e Portátil 64-bit), Web App completo (Chrome, Edge, Firefox, Safari), Android nativo v1.2.6 (em lançamento na Google Play) e iOS via PWA.
+- Plataformas: Windows 10/11 (Microsoft Store oficial, Instalador e Portátil 64-bit), Android nativo oficial na Google Play, Web App completo (Chrome, Edge, Firefox, Safari) e iOS via PWA.
 - Idiomas suportados: Português (Brasil), Inglês e Espanhol.
 - Preço: 100% gratuito para usar (servidores ilimitados, voz HD, 1080p 60 FPS e Missões gratuitas em PW Coins); planos PW Nitro opcionais.
 
