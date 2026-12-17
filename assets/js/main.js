@@ -401,7 +401,7 @@ document.addEventListener('DOMContentLoaded', () => {
           isBot: true,
           time: 'Hoje às 20:50',
           avatar: 'assets/images/logo-pw.jpg',
-          text: '<strong>Versão oficial v1.2.12 publicada — disponível na Google Play, Microsoft Store, PC e Web!</strong><br>• <strong>Missões de Convite + Insígnia Exclusiva:</strong> convide amigos com seu código <code>PWXXXXXX</code>, ganhe até <strong>+280 PW Coins</strong> e libere a Insígnia Mítica <strong>Embaixador Oficial PW</strong>.<br>• <strong>Loja PW com Kits 60 FPS &amp; Fotos em Tela Cheia:</strong> novos combos com 28% OFF e clique na foto de perfil, grupo ou comunidade para ampliar.<br>• <strong>Motor Realtime v2 &amp; Chamadas Aprimoradas:</strong> presença instantânea, vídeo sem mega-zoom, Grupos Privados e Modo Cinema no celular.',
+          text: '<strong>Versão oficial v1.2.13 publicada!</strong><br>• <strong>6 Novos Efeitos 60 FPS (Estilo Anime):</strong> novos visuais Shinobi &amp; Feiticeiro com aura mais nítida em todo o cartão de perfil.<br>• <strong>Privacidade Anti-Print no Perfil:</strong> proteção contra captura de tela (<code>FLAG_SECURE</code> no Android, Windows e Web) e remoção de download em perfis.<br>• <strong>Alertas da Microsoft Store &amp; Google Play:</strong> detecção automática em tempo real de novas atualizações publicadas nas lojas!',
           reactions: [{ type: 'rocket', count: 168 }, { type: 'heart', count: 112 }]
         }
       ]
@@ -640,15 +640,15 @@ document.addEventListener('DOMContentLoaded', () => {
   // ----------------------------------------------------
   const GITHUB_RELEASE_API = 'https://api.github.com/repos/COprivacy/PW-chat-jogo/releases/latest';
   const releaseInfo = {
-    tag: 'v1.2.12',
-    version: '1.2.12',
-    setupName: 'PW-Setup-1.2.12.exe',
+    tag: 'v1.2.13',
+    version: '1.2.13',
+    setupName: 'PW-Setup-1.2.13.exe',
     setupSize: '109.4 MB',
-    setupUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.12/PW-Setup-1.2.12.exe',
-    portableName: 'PW-1.2.12.exe',
+    setupUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.13/PW-Setup-1.2.13.exe',
+    portableName: 'PW-1.2.13.exe',
     portableSize: '100.0 MB',
-    portableUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.12/PW-1.2.12.exe',
-    releasePageUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/tag/v1.2.12',
+    portableUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.13/PW-1.2.13.exe',
+    releasePageUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/tag/v1.2.13',
   };
 
   const downloadModal = document.getElementById('downloadModal');
@@ -703,10 +703,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (typeof channelData !== 'undefined' && channelData['anuncios'] && channelData['anuncios'].messages[0]) {
       channelData['anuncios'].messages[0].text =
         `<strong>Versão oficial ${releaseInfo.tag} publicada!</strong><br>` +
-        `• Novo Explorar Comunidades PW com vitrine VIP de Impulsos (Pro, Destaque PW e Mega Vitrine Ouro 24K) e convites ativos 24h.<br>` +
-        `• 18 Efeitos de Perfil 60 FPS + 6 novos Temas exclusivos (Masculino &amp; Feminino) na Loja PW.<br>` +
-        `• Instalador Windows 64-bit (${releaseInfo.setupName}), Web App completo e Android nativo em lançamento.<br>` +
-        `Obrigado por fazerem parte dessa jornada!`;
+        `• <strong>24 Efeitos de Perfil 60 FPS</strong> (com 6 novos estilos inspirados em animes) + 6 Temas exclusivos &amp; Kits na Loja PW.<br>` +
+        `• <strong>Privacidade Anti-Print</strong> em perfis (Android, Windows e Web) + alertas em tempo real da Microsoft Store &amp; Google Play.<br>` +
+        `• Instalador Windows 64-bit (${releaseInfo.setupName}), Web App completo e Android nativo na Google Play.`;
     }
   }
 
