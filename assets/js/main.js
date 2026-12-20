@@ -401,7 +401,7 @@ document.addEventListener('DOMContentLoaded', () => {
           isBot: true,
           time: 'Hoje às 20:50',
           avatar: 'assets/images/logo-pw.jpg',
-          text: '<strong>Versão oficial v1.2.13 publicada!</strong><br>• <strong>6 Novos Efeitos 60 FPS (Estilo Anime):</strong> novos visuais Shinobi &amp; Feiticeiro com aura mais nítida em todo o cartão de perfil.<br>• <strong>Privacidade Anti-Print no Perfil:</strong> proteção contra captura de tela (<code>FLAG_SECURE</code> no Android, Windows e Web) e remoção de download em perfis.<br>• <strong>Alertas da Microsoft Store &amp; Google Play:</strong> detecção automática em tempo real de novas atualizações publicadas nas lojas!',
+          text: '<strong>Versão oficial v1.2.14 publicada!</strong><br>• <strong>Editor de Imagem &amp; Zoom no Chat:</strong> desenhe, coloque texto, corte e gire antes de enviar; nas imagens recebidas, dê zoom (100%–400%) com pinça ou scroll!<br>• <strong>Download Nativo no Android:</strong> imagens e vídeos do chat agora salvam direto na Galeria (<code>Pictures/PW</code>) com botão sempre visível no celular.<br>• <strong>Visualizador Nítido no Mobile:</strong> fundo escuro corrigido ao ampliar fotos de perfil + todos os 24 efeitos 60 FPS e alertas de lojas.',
           reactions: [{ type: 'rocket', count: 168 }, { type: 'heart', count: 112 }]
         }
       ]
@@ -640,15 +640,15 @@ document.addEventListener('DOMContentLoaded', () => {
   // ----------------------------------------------------
   const GITHUB_RELEASE_API = 'https://api.github.com/repos/COprivacy/PW-chat-jogo/releases/latest';
   const releaseInfo = {
-    tag: 'v1.2.13',
-    version: '1.2.13',
-    setupName: 'PW-Setup-1.2.13.exe',
-    setupSize: '109.4 MB',
-    setupUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.13/PW-Setup-1.2.13.exe',
-    portableName: 'PW-1.2.13.exe',
+    tag: 'v1.2.14',
+    version: '1.2.14',
+    setupName: 'PW-Setup-1.2.14.exe',
+    setupSize: '109.5 MB',
+    setupUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.14/PW-Setup-1.2.14.exe',
+    portableName: 'PW-1.2.14.exe',
     portableSize: '100.0 MB',
-    portableUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.13/PW-1.2.13.exe',
-    releasePageUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/tag/v1.2.13',
+    portableUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.14/PW-1.2.14.exe',
+    releasePageUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/tag/v1.2.14',
   };
 
   const downloadModal = document.getElementById('downloadModal');
