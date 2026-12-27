@@ -46,7 +46,7 @@
         ],
         "applicationCategory": "CommunicationApplication",
         "operatingSystem": "Windows 10, Windows 11, Web, Android, iOS (PWA)",
-        "softwareVersion": "1.2.15",
+        "softwareVersion": "1.2.16",
         "inLanguage": ["pt-BR", "en", "es"],
         "publisher": {
           "@type": "Organization",
@@ -356,6 +356,10 @@
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="9" x2="20" y2="9"></line><line x1="4" y1="15" x2="20" y2="15"></line><line x1="10" y1="3" x2="8" y2="21"></line><line x1="16" y1="3" x2="14" y2="21"></line></svg>
                 <span>geral</span>
               </button>
+              <button class="channel-btn" data-channel="jogos-gratis" style="color: #6ee7b7;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="9" x2="20" y2="9"></line><line x1="4" y1="15" x2="20" y2="15"></line><line x1="10" y1="3" x2="8" y2="21"></line><line x1="16" y1="3" x2="14" y2="21"></line></svg>
+                <span>jogos-gratis</span>
+              </button>
               <button class="channel-btn" data-channel="clipes">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="9" x2="20" y2="9"></line><line x1="4" y1="15" x2="20" y2="15"></line><line x1="10" y1="3" x2="8" y2="21"></line><line x1="16" y1="3" x2="14" y2="21"></line></svg>
                 <span>clipes-e-jogos</span>
@@ -380,9 +384,9 @@
                 <span>Squad Ranked</span>
                 <span class="voice-count">4/5</span>
               </button>
-              <button class="channel-btn" data-voice="Música & Resenha">
+              <button class="channel-btn" data-voice="Jogando & Resenha">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
-                <span>Música & Resenha</span>
+                <span>Jogando & Resenha</span>
                 <span class="voice-count">2/∞</span>
               </button>
             </div>
@@ -568,7 +572,7 @@
               <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.88rem;">
                 <div style="padding: 0.4rem 0.8rem; background: rgba(168,85,247,0.15); border-radius: 6px; color: #fff;"># torneio-semanal</div>
                 <div style="padding: 0.4rem 0.8rem; background: rgba(255,255,255,0.03); border-radius: 6px; color: var(--text-muted);"># fanarts-e-designs</div>
-                <div style="padding: 0.4rem 0.8rem; background: rgba(255,255,255,0.03); border-radius: 6px; color: var(--text-muted);"># pedidos-de-musica</div>
+                <div style="padding: 0.4rem 0.8rem; background: rgba(16,185,129,0.12); border-radius: 6px; color: #6ee7b7;"># jogos-gratis</div>
               </div>
             </div>
           </div>
@@ -753,7 +757,7 @@
             </li>
             <li class="feature-list-item">
               <span class="feature-check"><svg class="pw-icon pw-icon-sm pw-icon-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
-              <span><strong>DJ de Música Integrado:</strong> Toque músicas com comandos simples direto nas chamadas de voz.</span>
+              <span><strong>Radar de Jogos Grátis 24h:</strong> Busca automática a cada 2h por ofertas grátis em Steam, Epic, Android, PlayStation, Xbox e GOG direto em <strong>#jogos-gratis</strong>.</span>
             </li>
             <li class="feature-list-item">
               <span class="feature-check"><svg class="pw-icon pw-icon-sm pw-icon-purple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
@@ -879,6 +883,70 @@
         </div>
       </div>
 
+      <!-- Recurso 7: Radar de Jogos Grátis (#jogos-gratis) -->
+      <div class="feature-row" id="jogos-gratis">
+        <div class="feature-text">
+          <div class="feature-badge" style="border-color: rgba(52, 211, 153, 0.45); background: rgba(16, 185, 129, 0.12); color: #6ee7b7;">
+            <svg class="pw-icon pw-icon-sm" style="color: #34d399;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Novo • Radar de Jogos Grátis 24h</span>
+          </div>
+          <h2 class="feature-title">Nunca mais perca um jogo grátis na Steam, Epic, Android e consoles</h2>
+          <p class="feature-desc">
+            Dentro da comunidade oficial do <strong>PW</strong>, o canal <strong>#jogos-gratis</strong> funciona como uma <strong>vitrine estilo loja</strong> atualizada automaticamente a cada 2 horas pelo <strong>PW Oficial Bot</strong> — 100% gratuito.
+          </p>
+          <ul class="feature-list">
+            <li class="feature-list-item">
+              <span class="feature-check" style="background: rgba(16, 185, 129, 0.18); border-color: rgba(52, 211, 153, 0.4);"><svg class="pw-icon pw-icon-sm" style="color: #34d399;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+              <span><strong>Todas as plataformas em um só lugar:</strong> Janelas visuais com logo para <strong>Steam, Epic Games, PC, Android, iOS, PlayStation, Xbox e GOG</strong> com contagem ao vivo.</span>
+            </li>
+            <li class="feature-list-item">
+              <span class="feature-check" style="background: rgba(16, 185, 129, 0.18); border-color: rgba(52, 211, 153, 0.4);"><svg class="pw-icon pw-icon-sm" style="color: #34d399;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+              <span><strong>Descrições em Português &amp; prazo real:</strong> Cada oferta traz resumo traduzido em PT-BR, preço original riscado, contador de economia acumulada e aviso de últimos dias.</span>
+            </li>
+            <li class="feature-list-item">
+              <span class="feature-check" style="background: rgba(16, 185, 129, 0.18); border-color: rgba(52, 211, 153, 0.4);"><svg class="pw-icon pw-icon-sm" style="color: #34d399;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+              <span><strong>Resgate em 1 clique &amp; comando <code>/gratis</code>:</strong> Link direto para a loja oficial, busca instantânea, reação 🔥 da galera e alternância entre modo Vitrine e Chat.</span>
+            </li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="feature-card-glow" style="position: relative; overflow: hidden; border-color: rgba(52, 211, 153, 0.4);">
+            <img src="assets/images/logo-free-games.jpg" alt="" aria-hidden="true" style="position: absolute; right: -28px; top: -28px; width: 210px; height: 210px; object-fit: cover; opacity: 0.16; mix-blend-mode: screen; pointer-events: none; border-radius: 28px;">
+            <div style="position: relative; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap;">
+              <div style="display: flex; align-items: center; gap: 0.65rem;">
+                <img src="assets/images/logo-free-games.jpg" alt="Logo Radar de Jogos Grátis PW" style="width: 44px; height: 44px; border-radius: 12px; object-fit: cover; border: 1px solid rgba(52, 211, 153, 0.45);">
+                <div>
+                  <div style="font-size: 0.98rem; font-weight: 800; color: #fff;">#jogos-gratis</div>
+                  <div style="font-size: 0.72rem; color: #6ee7b7; font-weight: 700;">Atualizado a cada 2h • 24h por dia</div>
+                </div>
+              </div>
+              <span style="display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.25rem 0.65rem; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(52, 211, 153, 0.4); color: #a7f3d0; font-size: 0.7rem; font-weight: 800;">
+                <span style="width: 7px; height: 7px; border-radius: 50%; background: #34d399; display: inline-block;"></span>
+                PW Oficial • Analisando
+              </span>
+            </div>
+            <div style="position: relative; background: rgba(8, 12, 18, 0.88); border-radius: 12px; padding: 1rem; border: 1px solid rgba(52, 211, 153, 0.28); display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.8rem;">
+              <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.45rem; text-align: center;">
+                <div style="padding: 0.4rem 0.5rem; border-radius: 8px; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.35); color: #bae6fd; font-weight: 800; font-size: 0.74rem;">Steam</div>
+                <div style="padding: 0.4rem 0.5rem; border-radius: 8px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.28); color: #f3f4f6; font-weight: 800; font-size: 0.74rem;">Epic Games</div>
+                <div style="padding: 0.4rem 0.5rem; border-radius: 8px; background: rgba(52, 211, 153, 0.14); border: 1px solid rgba(52, 211, 153, 0.35); color: #a7f3d0; font-weight: 800; font-size: 0.74rem;">Android</div>
+                <div style="padding: 0.4rem 0.5rem; border-radius: 8px; background: rgba(96, 165, 250, 0.14); border: 1px solid rgba(96, 165, 250, 0.35); color: #bfdbfe; font-weight: 800; font-size: 0.74rem;">PlayStation</div>
+                <div style="padding: 0.4rem 0.5rem; border-radius: 8px; background: rgba(74, 222, 128, 0.14); border: 1px solid rgba(74, 222, 128, 0.35); color: #bbf7d0; font-weight: 800; font-size: 0.74rem;">Xbox</div>
+                <div style="padding: 0.4rem 0.5rem; border-radius: 8px; background: rgba(192, 132, 252, 0.14); border: 1px solid rgba(192, 132, 252, 0.35); color: #e9d5ff; font-weight: 800; font-size: 0.74rem;">PC &amp; GOG</div>
+              </div>
+              <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 0.75rem; border-radius: 8px; background: rgba(16, 185, 129, 0.13); border: 1px solid rgba(52, 211, 153, 0.32);">
+                <span style="color: #ecfdf5; font-weight: 700;">🎮 Ofertas 100% grátis + Descrição PT-BR</span>
+                <span style="color: #34d399; font-weight: 800;">Vitrine</span>
+              </div>
+              <div style="display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 0.75rem; border-radius: 8px; background: rgba(251, 191, 36, 0.11); border: 1px solid rgba(251, 191, 36, 0.3);">
+                <span style="color: #fef3c7; font-weight: 700;">⏳ Economia acumulada &amp; prazo limite</span>
+                <span style="color: #fbbf24; font-weight: 800;">Auto 24h</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -938,7 +1006,7 @@
           </div>
           <h3 class="benefit-title">Bots & Automação Completa</h3>
           <p class="benefit-desc">
-            Integrações abertas com bots de música, comandos de minigames, sistemas de níveis (XP) e ferramentas completas de administração.
+            PW Bot nativo com boas-vindas, moderação anti-spam, <strong>Radar de Jogos Grátis 24h</strong> (<code>#jogos-gratis</code> e <code>/gratis</code>), comandos <code>/lfg</code>, <code>/dado</code>, <code>/moeda</code>, <code>/sorteio</code> e <code>/faq</code>.
           </p>
         </div>
 
@@ -997,7 +1065,7 @@
               <a href="https://apps.microsoft.com/detail/9pm3tks4rv6s" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-glow" id="winStoreCardBtn">Baixar na Microsoft Store</a>
               <button class="download-alt-link" data-download-platform="Windows" id="winCardDownloadBtn">Ou baixar instalador .EXE / Portátil</button>
             </div>
-            <span class="download-meta" id="winDownloadMeta">Versão 1.2.15 • 109.5 MB</span>
+            <span class="download-meta" id="winDownloadMeta">Versão 1.2.16 • 109.5 MB</span>
           </div>
         </div>
 
@@ -1255,7 +1323,7 @@
     <div class="modal-card">
       <button class="modal-close-btn" id="modalCloseBtn" aria-label="Fechar Modal">&times;</button>
       <img src="assets/images/logo-app.jpg" alt="PW Logo" class="modal-icon">
-      <div class="modal-version-pill" id="modalReleaseBadge">Versão Oficial • v1.2.15</div>
+      <div class="modal-version-pill" id="modalReleaseBadge">Versão Oficial • v1.2.16</div>
       <h3 style="font-size: 1.4rem; font-weight: 800; color: #fff; margin-bottom: 0.45rem;">Download do PW</h3>
       <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 1.1rem;">
         Preparando o instalador oficial para <strong id="modalPlatformName" style="color: #fff;">Windows (64-bit)</strong> com aceleração por hardware e áudio HD.
@@ -1264,7 +1332,7 @@
       <div class="modal-file-info">
         <div class="modal-file-row">
           <span class="modal-file-label">Arquivo:</span>
-          <strong id="modalFileName" style="color: #fff;">PW-Setup-1.2.15.exe</strong>
+          <strong id="modalFileName" style="color: #fff;">PW-Setup-1.2.16.exe</strong>
         </div>
         <div class="modal-file-row">
           <span class="modal-file-label">Tamanho:</span>
@@ -1285,15 +1353,15 @@
         </span>
       </a>
 
-      <a href="https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.15/PW-Setup-1.2.15.exe" class="btn btn-primary btn-glow" id="modalDownloadAction" style="width: 100%; margin-bottom: 0.85rem;" rel="noopener noreferrer">
+      <a href="https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.16/PW-Setup-1.2.16.exe" class="btn btn-primary btn-glow" id="modalDownloadAction" style="width: 100%; margin-bottom: 0.85rem;" rel="noopener noreferrer">
         <span>Baixar Instalador Oficial (.EXE)</span>
       </a>
 
       <div class="modal-download-status" id="modalDownloadStatus" aria-live="polite"></div>
 
       <div class="modal-secondary-actions">
-        <a href="https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.15/PW-1.2.15.exe" id="modalPortableLink" class="modal-secondary-link" rel="noopener noreferrer">
-          Versão Portátil (.exe • <span id="modalPortableSize">100.0 MB</span>)
+        <a href="https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.16/PW-1.2.16.exe" id="modalPortableLink" class="modal-secondary-link" rel="noopener noreferrer">
+          Versão Portátil (.exe • <span id="modalPortableSize">100.1 MB</span>)
         </a>
       </div>
 

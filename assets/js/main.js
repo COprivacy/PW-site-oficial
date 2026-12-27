@@ -370,6 +370,20 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ]
     },
+    'jogos-gratis': {
+      title: 'jogos-gratis',
+      topic: 'Vitrine automática 24h com jogos grátis de Steam, Epic, Android, PlayStation, Xbox e GOG.',
+      messages: [
+        {
+          author: 'PW Oficial Bot',
+          isBot: true,
+          time: 'Hoje às 13:00',
+          avatar: 'assets/images/logo-free-games.jpg',
+          text: '🎮 <strong>Radar de Jogos Grátis atualizado!</strong><br>💰 <strong>Exemplo de oferta:</strong> US$ 19,99 → <strong style="color:#6ee7b7;">100% GRÁTIS</strong><br>🕹️ <strong>Plataformas:</strong> Steam, Epic Games, Android, iOS, PlayStation, Xbox, GOG e PC<br>📝 <strong>Sobre:</strong> Resumo traduzido em PT-BR, prazo de resgate, filtro por plataforma e botão direto para a loja oficial.',
+          reactions: [{ type: 'flame', count: 42 }, { type: 'gamepad', count: 29 }]
+        }
+      ]
+    },
     'clipes': {
       title: 'clipes-e-jogos',
       topic: 'Compartilhe suas melhores jogadas, destaques e clipes das suas partidas.',
@@ -401,30 +415,30 @@ document.addEventListener('DOMContentLoaded', () => {
           isBot: true,
           time: 'Hoje às 20:50',
           avatar: 'assets/images/logo-pw.jpg',
-          text: '<strong>Versão oficial v1.2.14 publicada!</strong><br>• <strong>Editor de Imagem &amp; Zoom no Chat:</strong> desenhe, coloque texto, corte e gire antes de enviar; nas imagens recebidas, dê zoom (100%–400%) com pinça ou scroll!<br>• <strong>Download Nativo no Android:</strong> imagens e vídeos do chat agora salvam direto na Galeria (<code>Pictures/PW</code>) com botão sempre visível no celular.<br>• <strong>Visualizador Nítido no Mobile:</strong> fundo escuro corrigido ao ampliar fotos de perfil + todos os 24 efeitos 60 FPS e alertas de lojas.',
+          text: '<strong>Versão oficial v1.2.16 publicada!</strong><br>• <strong>Novo #jogos-gratis:</strong> vitrine automática 24h com jogos grátis, filtros por plataforma e resumo em PT-BR.<br>• <strong>Loja PW mais prática:</strong> nova abertura animada e prévia de itens em pop-up no celular.<br>• <strong>Mais estabilidade:</strong> chamadas de vídeo mais fluidas, fotos em tela cheia e permissões unificadas no Android.',
           reactions: [{ type: 'rocket', count: 168 }, { type: 'heart', count: 112 }]
         }
       ]
     },
     'comandos': {
       title: 'comandos-bot',
-      topic: 'Use os comandos do PW Bot para tocar músicas, gerenciar cargos e brincadeiras.',
+      topic: 'Use os comandos do PW Bot: /gratis, /lfg, /faq, /dado, /moeda e /sorteio.',
       messages: [
         {
           author: 'Membro_VIP',
           isBot: false,
           time: 'Hoje às 10:05',
           avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&h=100&fit=crop&crop=faces',
-          text: '<code>/play synthwave lofi gaming chill</code>',
+          text: '<code>/gratis steam</code>',
           reactions: []
         },
         {
           author: 'PW Bot Mascote',
           isBot: true,
           time: 'Hoje às 10:05',
-          avatar: 'assets/images/logo-app.jpg',
-          text: 'Tocando agora no canal <strong>Música & Resenha</strong>: Synthwave Lofi Beats (Ao Vivo) • [00:00 / 03:45]',
-          reactions: [{ type: 'music', count: 7 }]
+          avatar: 'assets/images/logo-free-games.jpg',
+          text: '🎮 <strong>Radar PW — Ofertas Grátis (Steam):</strong> Encontrei jogos gratuitos por tempo limitado! Confira todos os detalhes e filtros por plataforma em <strong>#jogos-gratis</strong>.',
+          reactions: [{ type: 'flame', count: 14 }, { type: 'gamepad', count: 9 }]
         }
       ]
     }
@@ -586,7 +600,7 @@ document.addEventListener('DOMContentLoaded', () => {
           'Fala amigo! Que bom te ver aqui no PW! A plataforma está sempre pronta para jogar e trocar aquela resenha boa!',
           'Curti demais a mensagem! Bora convidar mais amigos para o seu servidor oficial!',
           'O PW está rodando super leve! Você também pode criar cargos exclusivos e bots personalizados.',
-          'Partiu jogar! Já estou preparando a playlist na sala de voz!'
+          'Partiu jogar! Dica: passe no canal #jogos-gratis para conferir as ofertas grátis atualizadas a cada 2h!'
         ];
         const randomResp = botResponses[Math.floor(Math.random() * botResponses.length)];
 
@@ -640,15 +654,15 @@ document.addEventListener('DOMContentLoaded', () => {
   // ----------------------------------------------------
   const GITHUB_RELEASE_API = 'https://api.github.com/repos/COprivacy/PW-chat-jogo/releases/latest';
   const releaseInfo = {
-    tag: 'v1.2.14',
-    version: '1.2.14',
-    setupName: 'PW-Setup-1.2.14.exe',
+    tag: 'v1.2.16',
+    version: '1.2.16',
+    setupName: 'PW-Setup-1.2.16.exe',
     setupSize: '109.5 MB',
-    setupUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.14/PW-Setup-1.2.14.exe',
-    portableName: 'PW-1.2.14.exe',
-    portableSize: '100.0 MB',
-    portableUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.14/PW-1.2.14.exe',
-    releasePageUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/tag/v1.2.14',
+    setupUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.16/PW-Setup-1.2.16.exe',
+    portableName: 'PW-1.2.16.exe',
+    portableSize: '100.1 MB',
+    portableUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/download/v1.2.16/PW-1.2.16.exe',
+    releasePageUrl: 'https://github.com/COprivacy/PW-chat-jogo/releases/tag/v1.2.16',
   };
 
   const downloadModal = document.getElementById('downloadModal');
