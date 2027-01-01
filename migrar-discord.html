@@ -97,6 +97,7 @@
               Migrar para o PW &rarr;
             </button>
           </form>
+          <p id="siteDiscordMigrateError" style="display:none; color:#fda4af; font-size:0.82rem; margin:-0.45rem 0 0.9rem 0.25rem;"></p>
 
           <div class="discord-migrate-actions">
             <a href="https://pw-oficial.web.app/?import_discord=1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
@@ -264,18 +265,31 @@
     (function () {
       var form = document.getElementById('siteDiscordMigrateForm');
       var input = document.getElementById('siteDiscordTemplateInput');
+      var errorEl = document.getElementById('siteDiscordMigrateError');
       if (!form || !input) return;
+
+      input.addEventListener('input', function () {
+        if (errorEl) {
+          errorEl.style.display = 'none';
+          errorEl.textContent = '';
+        }
+      });
 
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         var raw = (input.value || '').trim();
         var targetUrl = 'https://pw-oficial.web.app/?import_discord=1';
         if (raw) {
-          var match = raw.match(/(?:discord\.new\/|discord(?:app)?\.com\/template\/)([A-Za-z0-9]{6,32})/i);
-          var code = match ? match[1] : (/^[A-Za-z0-9]{6,32}$/.test(raw) ? raw : '');
-          if (code) {
-            targetUrl = 'https://pw-oficial.web.app/?import_discord=' + encodeURIComponent(code);
+          var match = raw.match(/(?:discord\.new\/|discord(?:app)?\.com\/template\/)([A-Za-z0-9_-]{6,32})/i);
+          var code = match ? match[1] : (/^[A-Za-z0-9_-]{6,32}$/.test(raw) ? raw : '');
+          if (!code) {
+            if (errorEl) {
+              errorEl.textContent = 'Link inválido. Use um link de modelo do Discord (ex: https://discord.new/XXXXXXXX) ou deixe em branco para abrir o importador.';
+              errorEl.style.display = 'block';
+            }
+            return;
           }
+          targetUrl = 'https://pw-oficial.web.app/?import_discord=' + encodeURIComponent(code);
         }
         window.open(targetUrl, '_blank', 'noopener,noreferrer');
       });
