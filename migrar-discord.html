@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Migrar do Discord para o PW (Grátis) | PW Oficial</title>
+  <meta name="description" content="Migre seu servidor do Discord para o PW de graça em segundos. Copie canais de texto, salas de voz, categorias e estrutura de cargos sem instalar bots e sem alterar nada no seu Discord.">
+  <meta name="keywords" content="migrar servidor discord, importar discord para pw, alternativa ao discord brasil, pw chat, transferir servidor discord grátis">
+  <meta name="author" content="Pavisoft Sistemas">
+  <meta name="theme-color" content="#040106">
+  <link rel="canonical" href="https://pwchat.com.br/migrar-discord.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PW Chat">
+  <meta property="og:url" content="https://pwchat.com.br/migrar-discord.html">
+  <meta property="og:title" content="Migre seu servidor do Discord para o PW, grátis.">
+  <meta property="og:description" content="Copie canais, categorias, salas de voz e cargos do seu Discord para o PW em 15 segundos. Nada muda no seu Discord e você confere tudo antes de criar.">
+  <meta property="og:image" content="https://pwchat.com.br/assets/images/logo-app.jpg">
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <canvas id="starsCanvas"></canvas>
+
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo-app.jpg" alt="Logo PW" class="brand-logo-img">
+        <div class="brand-text">
+          <span class="brand-title">PW <span class="gradient-text-purple">Oficial</span></span>
+          <span class="brand-tag">Conversar, Jogar &amp; Amigos</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html#inicio" class="nav-link">Início</a></li>
+        <li><a href="index.html#recursos" class="nav-link">Recursos</a></li>
+        <li><a href="migrar-discord.html" class="nav-link active">Migrar do Discord</a></li>
+        <li><a href="index.html#vantagens" class="nav-link">Vantagens</a></li>
+        <li><a href="index.html#baixar" class="nav-link">Baixar</a></li>
+        <li><a href="ajuda.html" class="nav-link">Ajuda</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="soundToggleBtn" class="sound-toggle-btn" title="Som: Ativo (Clique para silenciar)" aria-label="Alternar Efeitos Sonoros">
+          <svg class="pw-icon pw-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+        </button>
+        <a href="https://pw-oficial.web.app/?import_discord=1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm btn-open-web">Abrir no PW</a>
+        <a href="index.html#baixar" class="btn btn-primary btn-sm btn-glow">Baixar Grátis</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Principal: Dia de Mudança -->
+  <section class="discord-migrate-hero">
+    <div class="ambient-glow-orb glow-purple" style="top: -80px; left: -120px;"></div>
+    <div class="ambient-glow-orb glow-red" style="bottom: -100px; right: -120px;"></div>
+
+    <div class="container">
+      <div class="subpage-breadcrumb" style="margin-bottom: 1.5rem;">
+        <a href="index.html">PW Oficial</a>
+        <span>/</span>
+        <span>Ferramenta de migração do Discord</span>
+      </div>
+
+      <div class="discord-migrate-grid">
+        <!-- Coluna Esquerda: Headline + Form Interativo -->
+        <div>
+          <div class="discord-migrate-pill">✨ Dia de mudança • 100% Grátis</div>
+          <h1 class="discord-migrate-title">
+            Migre seu servidor do Discord para o <span class="gradient-text-emerald">PW, grátis.</span>
+          </h1>
+          <p class="discord-migrate-desc">
+            Nossa ferramenta oficial de migração copia os <strong>canais de texto</strong>, <strong>salas de voz</strong>, <strong>categorias</strong> e <strong>estrutura de cargos</strong> do seu servidor para um servidor novinho no PW. Nada muda no seu Discord, e você revisa tudo antes de criar.
+          </p>
+
+          <!-- Formulário Direto: cola discord.new/... aqui e já abre no PW com a prévia pronta -->
+          <form class="discord-migrate-form" id="siteDiscordMigrateForm">
+            <input
+              type="text"
+              id="siteDiscordTemplateInput"
+              class="discord-migrate-input"
+              placeholder="Cole o link discord.new/XXXXXXXX"
+              aria-label="Link do modelo do servidor do Discord"
+            >
+            <button type="submit" class="btn btn-primary btn-glow" style="white-space: nowrap;">
+              Migrar para o PW &rarr;
+            </button>
+          </form>
+
+          <div class="discord-migrate-actions">
+            <a href="https://pw-oficial.web.app/?import_discord=1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              Abrir ferramenta no PW Web
+            </a>
+            <a href="#como-funciona" class="btn btn-secondary btn-sm" style="background: rgba(255,255,255,0.04);">
+              Veja como funciona
+            </a>
+          </div>
+
+          <div class="discord-migrate-note">
+            <span><strong>✓</strong> 100% grátis</span>
+            <span><strong>✓</strong> Sem instalar bots no Discord</span>
+            <span><strong>✓</strong> Seu Discord continua intacto</span>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Diagrama Visual "Dia de Mudança" -->
+        <div class="migration-visual-card">
+          <div class="migration-visual-header">
+            <span class="migration-visual-tag">Dia de mudança</span>
+            <span class="migration-visual-live">Pronto em 15 segundos</span>
+          </div>
+
+          <div class="migration-columns">
+            <div class="migration-server-box">
+              <div class="migration-server-head">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="#818cf8" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028z"/></svg>
+                <span>seu-servidor</span>
+              </div>
+              <div class="migration-ch-row"># geral</div>
+              <div class="migration-ch-row"># clipes</div>
+              <div class="migration-ch-row"># procurando-time</div>
+              <div class="migration-ch-row">🔊 Squad Voz</div>
+              <div class="migration-ch-row">@ Mods &amp; VIPs</div>
+              <div class="migration-status-pill safe">fica como está</div>
+            </div>
+
+            <div class="migration-flow-center" aria-hidden="true">
+              <span class="migration-flow-chip">Canais</span>
+              <span class="migration-flow-chip">Categorias</span>
+              <span class="migration-flow-chip">Salas de Voz</span>
+              <span class="migration-flow-chip">Cargos</span>
+              <span class="migration-flow-arrow">&rarr;</span>
+            </div>
+
+            <div class="migration-server-box pw-target">
+              <div class="migration-server-head">
+                <img src="assets/images/logo-app.jpg" alt="PW">
+                <span>seu-servidor PW</span>
+              </div>
+              <div class="migration-ch-row"># geral</div>
+              <div class="migration-ch-row"># clipes</div>
+              <div class="migration-ch-row"># procurando-time</div>
+              <div class="migration-ch-row">🔊 Squad Voz HD</div>
+              <div class="migration-ch-row cine-bonus">🎬 Cine PW + 60 FPS</div>
+              <div class="migration-status-pill ready">pronto para a sua galera</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como Funciona em 3 Passos -->
+  <section class="benefits-section" id="como-funciona" style="padding-top: 2.5rem;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-pill">PASSO A PASSO SIMPLES</div>
+        <h2 class="section-title">Como migrar em menos de 1 minuto</h2>
+        <p class="section-desc">
+          Sem precisar dar permissão administrativa para bots externos — usamos o link oficial de Modelo do Servidor do próprio Discord.
+        </p>
+      </div>
+
+      <div class="migration-steps-grid">
+        <div class="migration-step-card">
+          <div class="migration-step-num">1</div>
+          <h3>Gere o link no Discord</h3>
+          <p>
+            No seu servidor do Discord, abra <strong>Configurações do Servidor &rarr; Modelo do Servidor</strong> (<em>Server Template</em>) e clique em <strong>Gerar / Copiar Link</strong> (<code>https://discord.new/...</code>).
+          </p>
+        </div>
+
+        <div class="migration-step-card">
+          <div class="migration-step-num">2</div>
+          <h3>Cole no PW e confira a prévia</h3>
+          <p>
+            Cole o link acima ou dentro do botão <strong>+ Criar Servidor &rarr; Discord</strong> no PW. Você visualiza todos os canais de texto, voz, categorias e cargos, podendo marcar ou desmarcar o que quiser trazer.
+          </p>
+        </div>
+
+        <div class="migration-step-card">
+          <div class="migration-step-num">3</div>
+          <h3>Chame sua comunidade</h3>
+          <p>
+            Em 1 clique o servidor nasce pronto no PW com código de convite <code>PW-XXXXX</code> ativo 24h, salas de voz Opus HD, transmissão <strong>1080p 60 FPS grátis</strong> e <strong>Cine PW</strong> para assistir vídeos juntos!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ da Migração -->
+  <section class="faq-section" style="padding-top: 2rem;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-pill">PERGUNTAS SOBRE A MIGRAÇÃO</div>
+        <h2 class="section-title">Dúvidas frequentes</h2>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item active">
+          <button class="faq-question">
+            <span>Meu servidor no Discord vai ser apagado ou alterado?</span>
+            <svg class="pw-icon pw-icon-sm faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <strong>Não!</strong> A ferramenta apenas lê a estrutura pública do link de modelo (<code>discord.new/...</code>) que você gerou. Seu servidor original no Discord continua 100% intacto.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Preciso instalar algum bot no meu Discord?</span>
+            <svg class="pw-icon pw-icon-sm faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            <strong>Não precisa instalar nenhum bot nem fazer login com sua conta do Discord.</strong> Basta copiar o link de Modelo do Servidor gerado nas configurações do próprio Discord e colar no PW.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>O que exatamente é importado para o PW?</span>
+            <svg class="pw-icon pw-icon-sm faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-answer">
+            O PW importa o <strong>nome e descrição do servidor</strong>, <strong>categorias</strong>, <strong>canais de texto</strong>, <strong>canais de avisos (somente leitura)</strong>, <strong>salas de voz</strong>, <strong>tópicos</strong> e identifica a <strong>estrutura de cargos</strong> — além de oferecer a opção de já incluir uma sala gratuita de <strong>Transmissão de Tela 60 FPS</strong>.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <div>
+          © 2026 <strong>PW - Conversar, jogar e fazer amizades</strong>. Desenvolvido por <strong style="color: var(--pw-purple-light); font-weight: 700;">Pavisoft Sistemas</strong>.
+        </div>
+        <div class="footer-bottom-links">
+          <a href="index.html">Início</a>
+          <a href="migrar-discord.html">Migrar do Discord</a>
+          <a href="index.html#baixar">Downloads</a>
+          <a href="ajuda.html">Suporte</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    (function () {
+      var form = document.getElementById('siteDiscordMigrateForm');
+      var input = document.getElementById('siteDiscordTemplateInput');
+      if (!form || !input) return;
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var raw = (input.value || '').trim();
+        var targetUrl = 'https://pw-oficial.web.app/?import_discord=1';
+        if (raw) {
+          var match = raw.match(/(?:discord\.new\/|discord(?:app)?\.com\/template\/)([A-Za-z0-9]{6,32})/i);
+          var code = match ? match[1] : (/^[A-Za-z0-9]{6,32}$/.test(raw) ? raw : '');
+          if (code) {
+            targetUrl = 'https://pw-oficial.web.app/?import_discord=' + encodeURIComponent(code);
+          }
+        }
+        window.open(targetUrl, '_blank', 'noopener,noreferrer');
+      });
+    })();
+  </script>
+</body>
+</html>

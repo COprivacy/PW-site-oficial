@@ -3277,4 +3277,359 @@ img {
   }
 }
 
+/* ==========================================================================
+   Migração do Discord -> PW (Homepage Banner & Página Dedicada)
+   ========================================================================== */
+.discord-migrate-section {
+  position: relative;
+  padding: 5.5rem 0;
+  overflow: hidden;
+}
+
+.discord-migrate-hero {
+  position: relative;
+  padding: 7.5rem 0 4.5rem;
+  overflow: hidden;
+}
+
+.discord-migrate-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 2.75rem;
+  align-items: center;
+}
+
+.discord-migrate-banner {
+  position: relative;
+  border-radius: 24px;
+  border: 1px solid rgba(139, 92, 246, 0.32);
+  background: linear-gradient(135deg, rgba(16, 12, 34, 0.94), rgba(10, 14, 28, 0.94));
+  padding: 2.5rem;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.discord-migrate-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.32rem 0.9rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(250, 204, 21, 0.16), rgba(168, 85, 247, 0.18));
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  color: #fde047;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.discord-migrate-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(2rem, 4.2vw, 3.35rem);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin-bottom: 1.1rem;
+}
+
+.discord-migrate-title .gradient-text-emerald {
+  background: linear-gradient(135deg, #34d399 0%, #38bdf8 50%, #c084fc 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.discord-migrate-desc {
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  line-height: 1.65;
+  margin-bottom: 1.5rem;
+  max-width: 560px;
+}
+
+.discord-migrate-form {
+  display: flex;
+  gap: 0.65rem;
+  background: rgba(5, 7, 15, 0.85);
+  border: 1px solid rgba(139, 92, 246, 0.45);
+  border-radius: 16px;
+  padding: 0.45rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.discord-migrate-form:focus-within {
+  border-color: #a855f7;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.2), 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+
+.discord-migrate-input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 0.92rem;
+  padding: 0.65rem 0.85rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.discord-migrate-input::placeholder {
+  color: #6b7280;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.discord-migrate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1.15rem;
+}
+
+.discord-migrate-note {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.discord-migrate-note span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.discord-migrate-note strong {
+  color: #34d399;
+}
+
+/* Visual Moving-Day Diagram Card */
+.migration-visual-card {
+  position: relative;
+  border-radius: 22px;
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  background: linear-gradient(155deg, rgba(15, 19, 36, 0.96), rgba(8, 10, 20, 0.98));
+  padding: 1.45rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 40px rgba(124, 58, 237, 0.16);
+}
+
+.migration-visual-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.1rem;
+}
+
+.migration-visual-tag {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fde047;
+}
+
+.migration-visual-live {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.migration-columns {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 0.85rem;
+  align-items: center;
+}
+
+.migration-server-box {
+  border-radius: 16px;
+  padding: 0.95rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(6, 8, 16, 0.82);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.migration-server-box.pw-target {
+  border-color: rgba(168, 85, 247, 0.48);
+  background: linear-gradient(160deg, rgba(24, 15, 48, 0.92), rgba(9, 12, 24, 0.95));
+  box-shadow: 0 0 28px rgba(139, 92, 246, 0.18);
+}
+
+.migration-server-head {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 0.25rem;
+}
+
+.migration-server-head img {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.migration-ch-row {
+  font-size: 0.76rem;
+  color: #cbd5e1;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 0.34rem 0.55rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.migration-ch-row.cine-bonus {
+  color: #f5d0fe;
+  background: rgba(168, 85, 247, 0.16);
+  border-color: rgba(168, 85, 247, 0.35);
+}
+
+.migration-status-pill {
+  margin-top: 0.35rem;
+  text-align: center;
+  font-size: 0.7rem;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 0.28rem 0.55rem;
+}
+
+.migration-status-pill.safe {
+  background: rgba(16, 185, 129, 0.18);
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  color: #6ee7b7;
+}
+
+.migration-status-pill.ready {
+  background: linear-gradient(135deg, #facc15, #f59e0b);
+  color: #09090b;
+}
+
+.migration-flow-center {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  align-items: center;
+}
+
+.migration-flow-chip {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #fef08a;
+  background: rgba(250, 204, 21, 0.12);
+  border: 1px solid rgba(250, 204, 21, 0.38);
+  border-radius: 8px;
+  padding: 0.28rem 0.65rem;
+  white-space: nowrap;
+}
+
+.migration-flow-arrow {
+  color: #a855f7;
+  font-size: 1.05rem;
+  font-weight: 900;
+  margin-top: 0.1rem;
+}
+
+.migration-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+  margin-top: 2rem;
+}
+
+.migration-step-card {
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(12, 14, 26, 0.85);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.migration-step-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6366f1, #a855f7);
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.migration-step-card h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.migration-step-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 960px) {
+  .discord-migrate-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .discord-migrate-banner {
+    padding: 1.65rem;
+  }
+
+  .migration-steps-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .discord-migrate-form {
+    flex-direction: column;
+  }
+
+  .migration-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .migration-flow-center {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .migration-flow-arrow {
+    transform: rotate(90deg);
+  }
+}
+
+
 
