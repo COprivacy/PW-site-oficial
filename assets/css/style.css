@@ -3631,5 +3631,400 @@ img {
   }
 }
 
+/* ==========================================================================
+   Vitrine Visual Nano Banana (Loja PW, Coleção Anime, Avatares & Cine PW)
+   ========================================================================== */
+.pw-store-showcase-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.pw-showcase-banners-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.pw-showcase-mini-banner {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  background: #070814;
+}
+
+.pw-showcase-mini-banner.nitro {
+  border-color: rgba(250, 204, 21, 0.42);
+}
+
+.pw-showcase-mini-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  transition: transform 0.45s ease;
+  display: block;
+}
+
+.pw-showcase-mini-banner:hover img {
+  transform: scale(1.06);
+}
+
+.pw-showcase-mini-scrim {
+  position: absolute;
+  inset: 0;
+  padding: 0.6rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.2rem;
+  background: linear-gradient(95deg, rgba(6, 7, 16, 0.92) 0%, rgba(10, 8, 22, 0.62) 48%, rgba(10, 8, 22, 0.08) 100%);
+}
+
+.pw-showcase-mini-scrim strong {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.15;
+}
+
+.pw-showcase-mini-tag {
+  align-self: flex-start;
+  font-size: 0.6rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.14rem 0.45rem;
+  border-radius: 999px;
+}
+
+.pw-showcase-mini-tag.cyan {
+  background: rgba(6, 182, 212, 0.22);
+  border: 1px solid rgba(34, 211, 238, 0.5);
+  color: #a5f3fc;
+}
+
+.pw-showcase-mini-tag.gold {
+  background: rgba(245, 158, 11, 0.22);
+  border: 1px solid rgba(251, 191, 36, 0.55);
+  color: #fde68a;
+}
+
+.pw-showcase-block-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #e2e8f0;
+}
+
+.pw-showcase-pill {
+  font-size: 0.64rem;
+  font-weight: 800;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(168, 85, 247, 0.2);
+  border: 1px solid rgba(192, 132, 252, 0.45);
+  color: #e9d5ff;
+}
+
+.pw-anime-effects-strip {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.pw-anime-orb-chip {
+  background: rgba(10, 6, 20, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 10px;
+  padding: 0.4rem 0.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.28rem;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pw-anime-orb-chip:hover {
+  transform: translateY(-3px);
+  border-color: rgba(192, 132, 252, 0.55);
+  box-shadow: 0 6px 18px rgba(139, 92, 246, 0.28);
+}
+
+.pw-anime-orb-chip img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.35));
+}
+
+.pw-anime-orb-chip span {
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: #cbd5e1;
+  text-align: center;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.pw-starter-avatars-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.55rem 0.75rem;
+  border-radius: 12px;
+  background: rgba(12, 8, 24, 0.85);
+  border: 1px solid rgba(139, 92, 246, 0.28);
+}
+
+.pw-avatar-stack {
+  display: flex;
+  align-items: center;
+}
+
+.pw-avatar-stack img {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 2px solid #0c0818;
+  margin-left: -8px;
+  transition: transform 0.2s ease, z-index 0.2s ease;
+}
+
+.pw-avatar-stack img:first-child {
+  margin-left: 0;
+}
+
+.pw-avatar-stack img:hover {
+  transform: translateY(-3px) scale(1.12);
+  position: relative;
+  z-index: 2;
+}
+
+.pw-avatar-stack-caption {
+  font-size: 0.74rem;
+  color: #cbd5e1;
+}
+
+.pw-avatar-stack-caption strong {
+  color: #fff;
+}
+
+/* Cine PW Visual Mockup */
+.pw-cine-mockup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  border-color: rgba(244, 63, 94, 0.35);
+}
+
+.pw-cine-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.pw-cine-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pw-cine-badge {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 0.04em;
+}
+
+.pw-cine-live {
+  font-size: 0.64rem;
+  font-weight: 800;
+  padding: 0.14rem 0.48rem;
+  border-radius: 999px;
+  background: rgba(225, 29, 72, 0.25);
+  border: 1px solid rgba(251, 113, 133, 0.5);
+  color: #fecdd3;
+}
+
+.pw-cine-lock {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 8px;
+  background: rgba(245, 158, 11, 0.15);
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  color: #fde68a;
+}
+
+.pw-cine-screen {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #05060d;
+}
+
+.pw-cine-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pw-cine-screen-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(5, 6, 13, 0.15) 0%, rgba(5, 6, 13, 0.62) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pw-cine-play-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  background: rgba(124, 58, 237, 0.88);
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  padding-left: 3px;
+  box-shadow: 0 10px 28px rgba(124, 58, 237, 0.55);
+}
+
+.pw-cine-reactions {
+  position: absolute;
+  right: 12px;
+  bottom: 14px;
+  display: flex;
+  gap: 0.3rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(6, 7, 15, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.82rem;
+}
+
+.pw-cine-progress-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.pw-cine-progress-fill {
+  width: 62%;
+  height: 100%;
+  background: linear-gradient(90deg, #ef4444, #a855f7, #38bdf8);
+}
+
+.pw-cine-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.pw-cine-viewers {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.74rem;
+  color: #cbd5e1;
+}
+
+.pw-cine-viewers img {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 2px solid #0b0816;
+  margin-left: -10px;
+}
+
+.pw-cine-viewers img:first-child {
+  margin-left: 0;
+}
+
+.pw-cine-providers {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+/* Floating Mascot Stickers on Migrar Discord card (inspired by tav.gg) */
+.pw-has-stickers {
+  position: relative;
+}
+
+.pw-floating-sticker {
+  position: absolute;
+  width: 68px;
+  height: 68px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55), 0 0 18px rgba(168, 85, 247, 0.45);
+  z-index: 4;
+  pointer-events: none;
+}
+
+.pw-sticker-top-right {
+  top: -26px;
+  right: -18px;
+  transform: rotate(9deg);
+}
+
+.pw-sticker-bottom-left {
+  bottom: -24px;
+  left: -18px;
+  transform: rotate(-8deg);
+}
+
+@media (max-width: 640px) {
+  .pw-showcase-banners-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pw-anime-effects-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .pw-floating-sticker {
+    width: 52px;
+    height: 52px;
+  }
+
+  .pw-sticker-top-right {
+    top: -18px;
+    right: -8px;
+  }
+
+  .pw-sticker-bottom-left {
+    bottom: -18px;
+    left: -8px;
+  }
+}
+
 
 
